@@ -4,32 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - aceo
-  server: 104.18.32.47
+- name: 🇮🇩 印尼 (Indonesia) 01 - aceo
+  server: 110.232.84.214
   port: 443
   udp: true
   type: vless
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
   tls: true
-  servername: sinavm2.soft10.ir
+  servername: id1vpn.jagoanip.my.id
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /vless
     headers:
-      Host: sinavm2.soft10.ir
+      Host: id1vpn.jagoanip.my.id
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - aceo
+  - 🇮🇩 印尼 (Indonesia) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - aceo
+  - 🇮🇩 印尼 (Indonesia) 01 - aceo
 rules:
 - MATCH,PROXIES

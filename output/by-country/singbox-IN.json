@@ -11,13 +11,16 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless"
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02 - aceo",
-      "server": "in.smrtai.top",
+      "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -25,7 +28,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -37,32 +40,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - aceo",
-      "server": "147.93.171.8",
-      "server_port": 8443,
-      "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
-      "tls": {
-        "enabled": true,
-        "server_name": "147-93-171-8.sslip.io",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vpn-live",
-        "headers": {
-          "Host": "147-93-171-8.sslip.io"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - aceo",
       "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
@@ -90,8 +67,7 @@
         "auto",
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo",
-        "🇮🇳 印度 (India) 04 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo"
       ]
     },
     {
@@ -100,8 +76,7 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo",
-        "🇮🇳 印度 (India) 04 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

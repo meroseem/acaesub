@@ -4,24 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo",
-      "server": "104.21.44.113",
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - aceo",
+      "server": "110.232.84.214",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
       "tls": {
         "enabled": true,
-        "server_name": "dry-snowflake-b29f.vpnetwork3567.workers.dev",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "id1vpn.jagoanip.my.id",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/vless",
         "headers": {
-          "Host": "dry-snowflake-b29f.vpnetwork3567.workers.dev"
+          "Host": "id1vpn.jagoanip.my.id"
         }
       }
     },
@@ -30,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
+        "🇮🇩 印尼 (Indonesia) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
+        "🇮🇩 印尼 (Indonesia) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
