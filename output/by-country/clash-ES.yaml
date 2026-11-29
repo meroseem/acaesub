@@ -12,6 +12,21 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 02 - aceo
+  server: 194.58.60.228
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  tls: true
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
+  servername: node43.lmdscdn.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: livestreamcontent
+- name: 🇪🇸 西班牙 (Spain) 03 - aceo
   server: 83.147.18.3
   port: 443
   udp: true
@@ -24,13 +39,6 @@ proxies:
     short-id: fd8cf7e1173f0edb
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 03 - aceo
-  server: 85.155.226.213
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
 proxy-groups:
 - name: PROXIES
   type: select

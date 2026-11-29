@@ -5,18 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo",
-      "server": "38.107.234.57",
-      "server_port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - aceo",
+      "server": "110.232.84.214",
+      "server_port": 443,
+      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
       "tls": {
         "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
+        "server_name": "id1vpn.jagoanip.my.id",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vless/"
+        "path": "/vless",
+        "headers": {
+          "Host": "id1vpn.jagoanip.my.id"
+        }
       }
     },
     {
@@ -24,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo"
+        "🇮🇩 印尼 (Indonesia) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo"
+        "🇮🇩 印尼 (Indonesia) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
