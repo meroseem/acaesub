@@ -5,32 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - aceo
-  server: zibanabz.jonsonvip.ir
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 378a0205-c4a4-4c03-b015-5c4cbff77f6c
-- name: 🇫🇮 芬兰 (Finland) 02 - aceo
-  server: 89.167.80.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 03 - aceo
-  server: mail1.besttotaldns.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mail1.besttotaldns.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - aceo
   server: 83.143.112.79
   port: 443
   udp: true
@@ -43,6 +17,28 @@ proxies:
     short-id: c9899c71959d69e4
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 02 - aceo
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 03 - aceo
+  server: 48.102.138.175
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 25QzRZqG6_xhYTy3Be7EXiE8UgaVyRl_GFx8mfXBLWc
+    short-id: 6aee1e2cdc4d33dd
+  servername: www.google.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,7 +47,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
   - 🇫🇮 芬兰 (Finland) 03 - aceo
-  - 🇫🇮 芬兰 (Finland) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,6 +55,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
   - 🇫🇮 芬兰 (Finland) 03 - aceo
-  - 🇫🇮 芬兰 (Finland) 04 - aceo
 rules:
 - MATCH,PROXIES

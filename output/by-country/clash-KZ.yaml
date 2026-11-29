@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 - aceo
-  server: 110.232.84.214
-  port: 443
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo
+  server: 38.107.234.57
+  port: 8443
   udp: true
   type: vless
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
   tls: true
-  servername: id1vpn.jagoanip.my.id
+  servername: 3h-kazakhstan1.09vpn.com
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 - aceo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 - aceo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo
 rules:
 - MATCH,PROXIES
