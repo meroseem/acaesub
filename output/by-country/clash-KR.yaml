@@ -13,20 +13,6 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 02 - aceo
-  server: 211.178.105.134
-  port: 6123
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇰🇷 韩国 (South Korea) 03 - aceo
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇰🇷 韩国 (South Korea) 04 - aceo
   server: 193.122.106.29
   port: 20000
   udp: true
@@ -36,7 +22,7 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇰🇷 韩国 (South Korea) 05 - aceo
+- name: 🇰🇷 韩国 (South Korea) 03 - aceo
   server: 132.226.226.189
   port: 50160
   udp: true
@@ -44,15 +30,15 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - aceo
+- name: 🇰🇷 韩国 (South Korea) 04 - aceo
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: 152.70.237.123
+  sni: bing.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - aceo
+- name: 🇰🇷 韩国 (South Korea) 05 - aceo
   server: 152.69.231.175
   port: 50160
   udp: true
@@ -60,7 +46,15 @@ proxies:
   password: 1beb216e3f60aea9555dae60d219a5ca
   sni: 152.69.231.175
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - aceo
+- name: 🇰🇷 韩国 (South Korea) 06 - aceo
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 07 - aceo
   server: 43.164.191.170
   port: 443
   udp: true
@@ -75,6 +69,20 @@ proxies:
     path: /kw7x2mq9
     headers:
       Host: krd.80782636.xyz
+- name: 🇰🇷 韩国 (South Korea) 08 - aceo
+  server: 162.159.130.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  tls: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl-0e0582c8
+    headers:
+      Host: realistic-artist-settled-ladder.trycloudflare.com
 - name: 🇰🇷 韩国 (South Korea) 09 - aceo
   server: 152.69.226.63
   port: 25555
@@ -84,16 +92,13 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 10 - aceo
-  server: 152.67.200.82
-  port: 50160
+  server: 211.178.105.134
+  port: 6123
   udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: t.me
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
 proxy-groups:
 - name: PROXIES
   type: select

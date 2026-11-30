@@ -12,49 +12,12 @@
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - aceo",
-      "server": "194.58.60.228",
-      "server_port": 443,
-      "uuid": "bbbee51e-021e-4e65-ba03-bf7de175116f",
-      "tls": {
-        "enabled": true,
-        "server_name": "node43.lmdscdn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
-          "short_id": "c5548af15927b698"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "livestreamcontent"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - aceo",
-      "server": "83.147.18.3",
-      "server_port": 443,
-      "uuid": "9f61cdf4-810d-4052-bbc7-2da0c8e20104",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA",
-          "short_id": "fd8cf7e1173f0edb"
-        }
-      }
+      "server": "108.181.71.154",
+      "server_port": 15996,
+      "method": "aes-128-gcm",
+      "password": "9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB"
     },
     {
       "type": "selector",
@@ -62,8 +25,7 @@
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01 - aceo",
-        "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo"
+        "🇪🇸 西班牙 (Spain) 02 - aceo"
       ]
     },
     {
@@ -71,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01 - aceo",
-        "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo"
+        "🇪🇸 西班牙 (Spain) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
