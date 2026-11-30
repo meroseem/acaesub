@@ -16,44 +16,17 @@ proxies:
     short-id: 9473acb8aaf08627
   servername: max.ru
   client-fingerprint: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
-  server: 82.202.182.32
-  port: 5269
-  udp: true
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  servername: max.ru
-  client-fingerprint: qq
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
-  server: 196.198.111.166
-  port: 8443
-  udp: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  tls: true
-  servername: usr-6b09ce88-api-v3.alcors.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - aceo
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - aceo
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
 rules:
 - MATCH,PROXIES

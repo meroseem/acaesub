@@ -17,17 +17,27 @@ proxies:
     short-id: a3a578ab
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇮🇱 以色列 (Israel) 02 - aceo
+  server: Ir.wbzo.ir
+  port: 2030
+  udp: true
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇱 以色列 (Israel) 01 - aceo
+  - 🇮🇱 以色列 (Israel) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇱 以色列 (Israel) 01 - aceo
+  - 🇮🇱 以色列 (Israel) 02 - aceo
 rules:
 - MATCH,PROXIES

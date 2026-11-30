@@ -4,27 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇺 澳大利亚 (Australia) 01 - aceo
-  server: 82.117.225.12
-  port: 443
+- name: 🇦🇱 AL 01 - aceo
+  server: 45.93.201.119
+  port: 12445
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 0beec9ba-b59c-506d-ab9f-6a408cbc8972
+  flow: xtls-rprx-vision
   tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
+  reality-opts:
+    public-key: G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k
+    short-id: 70a75d07aa1d1c04
+  servername: tia.kunisosi.bid
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 澳大利亚 (Australia) 01 - aceo
+  - 🇦🇱 AL 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺 澳大利亚 (Australia) 01 - aceo
+  - 🇦🇱 AL 01 - aceo
 rules:
 - MATCH,PROXIES
