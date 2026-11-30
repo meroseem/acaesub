@@ -4,24 +4,56 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 01 - aceo",
-      "server": "185.67.126.88",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "server": "64.227.160.216",
+      "server_port": 12502,
+      "method": "aes-128-gcm",
+      "password": "Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 - aceo",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
       "tls": {
         "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false,
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - aceo",
+      "tag": "🇮🇳 印度 (India) 03 - aceo",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - aceo",
       "server": "13.140.56.100",
       "server_port": 14430,
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -35,22 +67,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - aceo",
-      "server": "in.smrtai.top",
+      "tag": "🇮🇳 印度 (India) 05 - aceo",
+      "server": "185.67.126.88",
       "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
+        "server_name": "kuruish.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 06 - aceo",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
       }
     },
     {
@@ -60,7 +95,10 @@
         "auto",
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo",
+        "🇮🇳 印度 (India) 04 - aceo",
+        "🇮🇳 印度 (India) 05 - aceo",
+        "🇮🇳 印度 (India) 06 - aceo"
       ]
     },
     {
@@ -69,7 +107,10 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo",
+        "🇮🇳 印度 (India) 04 - aceo",
+        "🇮🇳 印度 (India) 05 - aceo",
+        "🇮🇳 印度 (India) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

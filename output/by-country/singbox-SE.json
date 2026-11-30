@@ -6,14 +6,43 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - aceo",
+      "server": "13.49.210.251",
+      "server_port": 2088,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "bxT/Ep9yGAuxzL3/E8J8iM+poJ02g618I0nef8TbMjI=:eIVbxnNerPW2hTw24XikoGUlVFaFj0XYLAWaBnThcgI="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - aceo",
       "server": "138.199.55.243",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - aceo",
+      "server": "144.31.179.240",
+      "server_port": 2053,
+      "uuid": "87438aed-8cb5-4542-95e3-42b0d7fbb8ef",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
+          "short_id": "cc981b746a300649"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - aceo",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - aceo",
       "server": "62.93.166.184",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,18 +55,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - aceo",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - aceo",
       "server": "138.124.86.230",
       "server_port": 48115,
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
       "tls": {
         "enabled": true,
         "server_name": "138-124-86-230.sslip.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -45,8 +70,21 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - aceo",
+      "server": "138.199.55.230",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - aceo",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - aceo",
       "server": "ws.dhafhdtjdti.site",
       "server_port": 2053,
       "uuid": "9f749472-c636-4c5a-af51-7f8feefaac81",
@@ -66,16 +104,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - aceo",
-      "server": "5.178.109.174",
-      "server_port": 14430,
-      "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "5.178.109.174"
+      "tag": "🇸🇪 瑞典 (Sweden) 08 - aceo",
+      "server": "201.24.122.43",
+      "server_port": 443,
+      "uuid": "d67f39d6-0838-029a-b945-bbae3335e332",
+      "tls": {
+        "enabled": true,
+        "server_name": "gr.convexia.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -87,7 +131,10 @@
         "🇸🇪 瑞典 (Sweden) 02 - aceo",
         "🇸🇪 瑞典 (Sweden) 03 - aceo",
         "🇸🇪 瑞典 (Sweden) 04 - aceo",
-        "🇸🇪 瑞典 (Sweden) 05 - aceo"
+        "🇸🇪 瑞典 (Sweden) 05 - aceo",
+        "🇸🇪 瑞典 (Sweden) 06 - aceo",
+        "🇸🇪 瑞典 (Sweden) 07 - aceo",
+        "🇸🇪 瑞典 (Sweden) 08 - aceo"
       ]
     },
     {
@@ -98,7 +145,10 @@
         "🇸🇪 瑞典 (Sweden) 02 - aceo",
         "🇸🇪 瑞典 (Sweden) 03 - aceo",
         "🇸🇪 瑞典 (Sweden) 04 - aceo",
-        "🇸🇪 瑞典 (Sweden) 05 - aceo"
+        "🇸🇪 瑞典 (Sweden) 05 - aceo",
+        "🇸🇪 瑞典 (Sweden) 06 - aceo",
+        "🇸🇪 瑞典 (Sweden) 07 - aceo",
+        "🇸🇪 瑞典 (Sweden) 08 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

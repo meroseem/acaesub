@@ -12,21 +12,25 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
 - name: 🇬🇧 英国 (United Kingdom) 02 - aceo
-  server: 142.202.51.22
-  port: 19999
+  server: 57.129.131.200
+  port: 4443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: 🇬🇧 英国 (United Kingdom) 03 - aceo
-  server: 94.156.250.148
-  port: 7001
+  server: 46.250.250.149
+  port: 2053
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
+  type: vless
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  tls: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇬🇧 英国 (United Kingdom) 04 - aceo
-  server: 38.114.120.221
+  server: 142.202.51.22
   port: 19999
   udp: true
   type: ss
@@ -40,13 +44,56 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 06 - aceo
+  server: 38.114.120.221
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 07 - aceo
   server: 66.163.117.245
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 07 - aceo
+- name: 🇬🇧 英国 (United Kingdom) 08 - aceo
+  server: 136.176.68.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
+    short-id: a6040129ad7f4b74
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 09 - aceo
+  server: 149.7.16.228
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 10 - aceo
+  server: 51.89.194.151
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 7a321450-69a3-4fe5-b347-ad2169e5d284
+  tls: true
+  reality-opts:
+    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
+    short-id: c36042c276917a43
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 11 - aceo
   server: 142.202.51.42
   port: 1270
   udp: true
@@ -57,7 +104,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 08 - aceo
+- name: 🇬🇧 英国 (United Kingdom) 12 - aceo
+  server: 128.254.186.82
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 128.254.186.82
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 13 - aceo
   server: 57.129.132.223
   port: 80
   udp: true
@@ -70,63 +125,33 @@ proxies:
     path: /vmess/
     headers:
       Host: google.com
-- name: 🇬🇧 英国 (United Kingdom) 09 - aceo
-  server: 57.129.132.223
-  port: 80
-  udp: true
-  type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🇬🇧 英国 (United Kingdom) 10 - aceo
-  server: 128.254.186.82
-  port: 13337
-  udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 11 - aceo
-  server: 146.70.61.37
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 12 - aceo
-  server: 98.98.142.161
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 13 - aceo
-  server: 98.98.207.163
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇬🇧 英国 (United Kingdom) 14 - aceo
-  server: 138.124.125.193
+  server: 46.250.240.80
+  port: 2053
+  udp: true
+  type: vless
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  tls: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 15 - aceo
+  server: 193.188.21.253
   port: 10444
   udp: true
   type: vless
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: 8debcf36f1cc69ff
-  servername: ads.x5.ru
+  servername: video.yandex.ru
   client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 15 - aceo
-  server: chatgpt.com
+- name: 🇬🇧 英国 (United Kingdom) 16 - aceo
+  server: 172.64.155.209
   port: 443
   udp: true
   type: vless
@@ -140,7 +165,7 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
-- name: 🇬🇧 英国 (United Kingdom) 16 - aceo
+- name: 🇬🇧 英国 (United Kingdom) 17 - aceo
   server: 82.202.183.11
   port: 443
   udp: true
@@ -151,8 +176,8 @@ proxies:
   reality-opts:
     public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
   servername: smart-api02.burevestnik.io
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 17 - aceo
+  client-fingerprint: safari
+- name: 🇬🇧 英国 (United Kingdom) 18 - aceo
   server: 104.18.32.47
   port: 443
   udp: true
@@ -189,6 +214,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 15 - aceo
   - 🇬🇧 英国 (United Kingdom) 16 - aceo
   - 🇬🇧 英国 (United Kingdom) 17 - aceo
+  - 🇬🇧 英国 (United Kingdom) 18 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -211,5 +237,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 15 - aceo
   - 🇬🇧 英国 (United Kingdom) 16 - aceo
   - 🇬🇧 英国 (United Kingdom) 17 - aceo
+  - 🇬🇧 英国 (United Kingdom) 18 - aceo
 rules:
 - MATCH,PROXIES

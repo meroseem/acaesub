@@ -4,30 +4,44 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - aceo
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
+  server: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  type: hysteria2
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
-  server: ibsdsf.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
+  server: 29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  type: hysteria2
+  password: fcd39788-ca23-11ed-86e2-f23c913c8d2b
+  sni: 29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo
+- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo
+  server: 188.132.174.62
+  port: 42238
+  udp: true
+  type: vless
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
+- name: 🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo
+  server: 130.94.95.126
+  port: 443
+  udp: true
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -35,7 +49,15 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - aceo
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -43,34 +65,29 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - aceo
-  server: 47.254.170.95
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - aceo
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo
+  - 🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - aceo
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo
+  - 🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
+  server: 213.183.63.60
+  port: 9061
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
   server: 195.123.226.21
   port: 443
   udp: true
@@ -16,18 +23,34 @@ proxies:
     public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
+  server: 213.183.53.49
+  port: 8465
+  udp: true
+  type: vless
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  tls: true
+  servername: packs.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
 rules:
 - MATCH,PROXIES
