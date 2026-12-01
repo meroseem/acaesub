@@ -5,95 +5,75 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - aceo
-  server: 149.22.87.240
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 02 - aceo
   server: 149.22.87.241
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
+- name: 🇯🇵 日本 (Japan) 02 - aceo
+  server: 149.22.87.240
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
 - name: 🇯🇵 日本 (Japan) 03 - aceo
-  server: 8.209.198.176
+  server: 8.216.18.170
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - aceo
-  server: 47.74.18.249
+  server: 8.216.18.189
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - aceo
-  server: 47.245.32.129
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 06 - aceo
-  server: 8.216.8.185
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 07 - aceo
-  server: 8.216.9.15
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 08 - aceo
-  server: jpa.123069.xyz
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 09 - aceo
   server: 149.22.87.204
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 10 - aceo
-  server: 8.211.174.191
+- name: 🇯🇵 日本 (Japan) 06 - aceo
+  server: 47.74.18.249
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 11 - aceo
-  server: 168.110.63.247
-  port: 8081
+- name: 🇯🇵 日本 (Japan) 07 - aceo
+  server: 8.216.9.151
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - aceo
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: r711ALsXTIQgmPTvUCqVkw
+- name: 🇯🇵 日本 (Japan) 09 - aceo
+  server: 168.138.43.75
+  port: 80
   udp: true
   type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: /vless
-- name: 🇯🇵 日本 (Japan) 12 - aceo
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 13 - aceo
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: 🇯🇵 日本 (Japan) 10 - aceo
   server: 158.101.151.157
   port: 443
   udp: true
@@ -105,16 +85,8 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 14 - aceo
-  server: liqzf4z-g05.jp05-h6-vm0.entry.fr0528.art
-  port: 46486
-  udp: true
-  type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 15 - aceo
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 11 - aceo
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -125,37 +97,59 @@ proxies:
   network: ws
   ws-opts:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 16 - aceo
-  server: 5gwhvun-g05.jp03-j7-vm0.entry.fr0528.art
-  port: 21585
-  udp: true
-  type: vmess
-  uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-  alterId: 1
-  cipher: auto
-  tls: true
-  servername: 5gwhvun-g05.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 17 - aceo
-  server: 85.234.83.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 18 - aceo
+- name: 🇯🇵 日本 (Japan) 12 - aceo
   server: 129.225.181.46
   port: 8443
   udp: true
   type: hysteria2
   password: oracle_hy2_pass_2026
-  sni: 129.225.181.46
+  sni: bing.com
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 19 - aceo
+- name: 🇯🇵 日本 (Japan) 13 - aceo
+  server: 23.27.11.86
+  port: 443
+  udp: true
+  type: vless
+  uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
+  flow: xtls-rprx-vision
+  tls: true
+  servername: jp.burmy.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 14 - aceo
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 15 - aceo
+  server: 139.162.91.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
+  tls: true
+  reality-opts:
+    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
+    short-id: 7bae4b22
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 16 - aceo
   server: 172.104.105.212
   port: 443
   udp: true
@@ -172,23 +166,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 20 - aceo
-  server: 47.91.2.13
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 21 - aceo
-  server: 172.105.212.91
+- name: 🇯🇵 日本 (Japan) 17 - aceo
+  server: 172.237.14.205
   port: 443
   udp: true
   type: vless
-  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
+  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
   tls: true
   reality-opts:
-    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
-    short-id: '17676229'
+    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
+    short-id: da26e5a2
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -196,7 +183,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 22 - aceo
+- name: 🇯🇵 日本 (Japan) 18 - aceo
   server: 139.162.101.74
   port: 443
   udp: true
@@ -213,75 +200,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 23 - aceo
-  server: 139.162.91.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  tls: true
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 24 - aceo
-  server: 172.105.203.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  tls: true
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 25 - aceo
-  server: 172.237.27.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  tls: true
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 26 - aceo
-  server: 172.237.14.142
-  port: 443
-  udp: true
-  type: vless
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  tls: true
-  reality-opts:
-    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
-    short-id: 6093f81a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 27 - aceo
+- name: 🇯🇵 日本 (Japan) 19 - aceo
   server: 172.104.86.181
   port: 443
   udp: true
@@ -298,23 +217,156 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 28 - aceo
-  server: 8.216.16.98
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 29 - aceo
-  server: 139.162.91.200
+- name: 🇯🇵 日本 (Japan) 20 - aceo
+  server: 139.162.91.137
   port: 443
   udp: true
   type: vless
-  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   tls: true
   reality-opts:
-    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
-    short-id: 7bae4b22
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 21 - aceo
+  server: 172.237.27.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: f17019c8-b994-4913-b6f6-a443786349c9
+  tls: true
+  reality-opts:
+    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
+    short-id: 27bb3638
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 22 - aceo
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 23 - aceo
+  server: 172.105.212.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
+  tls: true
+  reality-opts:
+    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
+    short-id: '17676229'
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 24 - aceo
+  server: 172.237.14.142
+  port: 443
+  udp: true
+  type: vless
+  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
+  tls: true
+  reality-opts:
+    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
+    short-id: 6093f81a
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 25 - aceo
+  server: 172.238.18.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
+  tls: true
+  reality-opts:
+    public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
+    short-id: 6ff775ae
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 26 - aceo
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 27 - aceo
+  server: 139.162.91.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
+  tls: true
+  reality-opts:
+    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
+    short-id: dee2fdee
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 28 - aceo
+  server: iu49q4j-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  udp: true
+  type: vmess
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 29 - aceo
+  server: 139.162.91.224
+  port: 443
+  udp: true
+  type: vless
+  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
+  tls: true
+  reality-opts:
+    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
+    short-id: e5b03494
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -338,121 +390,16 @@ proxies:
   ws-opts:
     path: /ws
 - name: 🇯🇵 日本 (Japan) 31 - aceo
-  server: 139.162.91.247
+  server: 85.234.83.253
   port: 443
   udp: true
   type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  servername: kuruish.org
+  skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 32 - aceo
-  server: 172.237.14.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  tls: true
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 33 - aceo
-  server: 139.162.91.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  tls: true
-  reality-opts:
-    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
-    short-id: e5b03494
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 34 - aceo
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 35 - aceo
-  server: 172.238.18.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  tls: true
-  reality-opts:
-    public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
-    short-id: 6ff775ae
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 36 - aceo
-  server: 54hhvy6.g05.jp05-vm5.entry.rtysjur.quest
-  port: 64658
-  udp: true
-  type: vmess
-  uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 37 - aceo
-  server: 168.138.43.75
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: jp01.a0a.xyz
-- name: 🇯🇵 日本 (Japan) 38 - aceo
-  server: 5gocvy6.g05.jp06-vm5.entry.rtysjur.quest
-  port: 666
-  udp: true
-  type: vmess
-  uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 39 - aceo
-  server: jp.075661.xyz
+  server: 140.238.55.215
   port: 46935
   udp: true
   type: vless
@@ -464,58 +411,29 @@ proxies:
     short-id: e582410c5e3ccd68
   servername: yahoo.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 40 - aceo
-  server: 54hhzyn-g05.jp06-jz-vm0.entry.fr0528.art
-  port: 28787
-  udp: true
-  type: vmess
-  uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-  alterId: 1
-  cipher: auto
-  tls: true
-  servername: 54hhzyn-g05.jp06-jz-vm0.entry.fr0528.art
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 41 - aceo
-  server: y.d.o.h.v.u.6.e.d.jp03-ae5.entry.v51124-5.qpon
-  port: 491
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇯🇵 日本 (Japan) 42 - aceo
-  server: y.g.w.c.v.y.n.e.d.jp09-ae5.entry.v51124-5.qpon
-  port: 11161
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇯🇵 日本 (Japan) 43 - aceo
-  server: b.4.h.h.v.t.a.e.d.jp01-ae5.entry.v51124-5.qpon
-  port: 476
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇯🇵 日本 (Japan) 44 - aceo
-  server: y.d.w.c.z.y.n.e.d.jp08-ae5.entry.v51124-5.qpon
-  port: 12546
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇯🇵 日本 (Japan) 45 - aceo
-  server: 43.165.132.209
+- name: 🇯🇵 日本 (Japan) 33 - aceo
+  server: 162.159.254.3
   port: 443
   udp: true
   type: vless
-  uuid: 36563774-d6a1-4a9e-9019-b9338b428b03
-  flow: xtls-rprx-vision
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  reality-opts:
-    public-key: S4VofD2vevpaTUDConTykiEYOMZ7YSVulxleOQLBuAA
-    short-id: 3a9f1c7e
-  servername: www.yahoo.co.jp
-  client-fingerprint: random
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 34 - aceo
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -555,17 +473,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 32 - aceo
   - 🇯🇵 日本 (Japan) 33 - aceo
   - 🇯🇵 日本 (Japan) 34 - aceo
-  - 🇯🇵 日本 (Japan) 35 - aceo
-  - 🇯🇵 日本 (Japan) 36 - aceo
-  - 🇯🇵 日本 (Japan) 37 - aceo
-  - 🇯🇵 日本 (Japan) 38 - aceo
-  - 🇯🇵 日本 (Japan) 39 - aceo
-  - 🇯🇵 日本 (Japan) 40 - aceo
-  - 🇯🇵 日本 (Japan) 41 - aceo
-  - 🇯🇵 日本 (Japan) 42 - aceo
-  - 🇯🇵 日本 (Japan) 43 - aceo
-  - 🇯🇵 日本 (Japan) 44 - aceo
-  - 🇯🇵 日本 (Japan) 45 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -605,16 +512,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 32 - aceo
   - 🇯🇵 日本 (Japan) 33 - aceo
   - 🇯🇵 日本 (Japan) 34 - aceo
-  - 🇯🇵 日本 (Japan) 35 - aceo
-  - 🇯🇵 日本 (Japan) 36 - aceo
-  - 🇯🇵 日本 (Japan) 37 - aceo
-  - 🇯🇵 日本 (Japan) 38 - aceo
-  - 🇯🇵 日本 (Japan) 39 - aceo
-  - 🇯🇵 日本 (Japan) 40 - aceo
-  - 🇯🇵 日本 (Japan) 41 - aceo
-  - 🇯🇵 日本 (Japan) 42 - aceo
-  - 🇯🇵 日本 (Japan) 43 - aceo
-  - 🇯🇵 日本 (Japan) 44 - aceo
-  - 🇯🇵 日本 (Japan) 45 - aceo
 rules:
 - MATCH,PROXIES

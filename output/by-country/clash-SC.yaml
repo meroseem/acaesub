@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - aceo
-  server: 45.207.207.25
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
   server: 201.4.100.9
   port: 443
   udp: true
@@ -24,18 +17,13 @@ proxies:
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
-  server: 46.29.255.123
-  port: 59539
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
+  server: 45.207.207.25
+  port: 443
   udp: true
-  type: vless
-  uuid: 30572b57-f5ab-4eb8-82d4-a24d399b99f6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ
-  servername: cloudflare-dns.com
-  client-fingerprint: safari
+  type: ss
+  cipher: aes-256-gcm
+  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - aceo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - aceo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
 rules:
 - MATCH,PROXIES

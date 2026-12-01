@@ -5,63 +5,84 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - aceo
+  server: us4.78b6f218-a566-9905-b660-cd30c9ea0e03.c6ee644a.the-best-airport.com
+  port: 443
+  udp: true
+  type: trojan
+  password: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
+  sni: update.microsoft.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - aceo
   server: 27.124.5.86
   port: 8388
   udp: true
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - aceo
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - aceo
   server: 202.146.222.174
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
+  sni: https%3a%2f%2ft.me%2fwangcai2
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - aceo
-  server: 8.210.92.38
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: firefox
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - aceo
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - aceo
   server: 31.57.248.176
   port: 50160
   udp: true
   type: hysteria2
   password: b0917015b656b3dd2286b5633af0c5c1
-  sni: 31.57.248.176
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - aceo
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2üá®üá≥
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - aceo
-  server: free.fugui.lol
-  port: 54075
+  server: 202.146.222.89
+  port: 443
   udp: true
-  type: vless
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  servername: swdist.apple.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - aceo
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - aceo
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - aceo
+  server: m.cnmjin.net
+  port: 16622
+  udp: true
+  type: vmess
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - aceo
   server: 91.199.84.134
   port: 443
   udp: true
@@ -70,68 +91,13 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - aceo
-  server: b.d.h.3.z.y.2.e.d.hk09-vm5.entry.v51124-5.qpon
-  port: 15268
-  udp: true
-  type: vmess
-  uuid: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-  alterId: 1
-  cipher: auto
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - aceo
-  server: b.4.h.h.v.u.6.e.d.hk03-ae5.entry.v51124-5.qpon
-  port: 763
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - aceo
-  server: y.g.w.h.v.u.n.e.d.hk04-ae5.entry.v51124-5.qpon
-  port: 807
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
 - name: 🇭🇰 中国香港 (Hong Kong) 11 - aceo
-  server: b.g.o.3.4.u.2.e.d.hk05-ae5.entry.v51124-5.qpon
-  port: 1815
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - aceo
   server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - aceo
-  server: 116.213.43.43
-  port: 11106
-  udp: true
-  type: vless
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - aceo
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -148,9 +114,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 10 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 11 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 12 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 13 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 14 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -167,8 +130,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 10 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 11 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 12 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 13 - aceo
-  - 🇭🇰 中国香港 (Hong Kong) 14 - aceo
 rules:
 - MATCH,PROXIES

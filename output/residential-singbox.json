@@ -4,63 +4,40 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
-      "server": "919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com",
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - aceo",
+      "server": "12.217.32.106",
       "server_port": 443,
-      "password": "bd515574-3b10-11ee-ac14-f23c9164ca5d",
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com",
-        "insecure": true
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": false
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo",
-      "server": "29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com",
+      "server": "2e6a013f-tpneo0-tpkh0c-1r7od.hk3.hyhuawei.com",
       "server_port": 443,
-      "password": "fcd39788-ca23-11ed-86e2-f23c913c8d2b",
+      "password": "6d56436c-150d-11f0-b0c8-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com",
-        "insecure": true
+        "server_name": "2e6a013f-tpneo0-tpkh0c-1r7od.hk3.hyhuawei.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo",
-      "server": "188.132.174.62",
-      "server_port": 42238,
-      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
-      "transport": {
-        "type": "ws",
-        "path": "/websocket"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo",
-      "server": "130.94.95.126",
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - aceo",
+      "server": "47.254.170.95",
       "server_port": 443,
-      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
-      "tls": {
-        "enabled": true,
-        "server_name": "navi.bankrate.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "short_id": "2da72ce6"
-        }
-      }
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -72,8 +49,8 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo",
-      "server": "quick.634570.xyz",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo",
+      "server": "42.200.231.107",
       "server_port": 34567,
       "password": "alvin9999.com",
       "tls": {
@@ -84,13 +61,13 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - aceo",
+      "server": "a54ge.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.com",
+        "server_name": "docs.microsoft.com",
         "insecure": true
       }
     },
@@ -99,26 +76,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
+        "🇺🇸 美国 (United States) 01 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo",
-        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo",
-        "🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo",
+        "🇩🇪 德国 (Germany) 03 (移动家宽) - aceo",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo"
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
+        "🇺🇸 美国 (United States) 01 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo",
-        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - aceo",
-        "🇮🇩 印尼 (Indonesia) 04 (移动家宽) - aceo",
+        "🇩🇪 德国 (Germany) 03 (移动家宽) - aceo",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - aceo",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - aceo"
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

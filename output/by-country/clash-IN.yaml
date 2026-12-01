@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - aceo
-  server: 64.227.160.216
-  port: 12502
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
-- name: 🇮🇳 印度 (India) 02 - aceo
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -23,19 +16,7 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - aceo
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 04 - aceo
+- name: 🇮🇳 印度 (India) 02 - aceo
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -46,7 +27,7 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 05 - aceo
+- name: 🇮🇳 印度 (India) 03 - aceo
   server: 185.67.126.88
   port: 443
   udp: true
@@ -55,17 +36,48 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 06 - aceo
-  server: 152.67.8.205
-  port: 80
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 04 - aceo
+  server: 187.127.191.9
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: ftp.debian.org
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ftp.debian.org
+- name: 🇮🇳 印度 (India) 05 - aceo
+  server: 178.212.35.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 06 - aceo
+  server: 13.140.74.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 proxy-groups:
 - name: PROXIES
   type: select
