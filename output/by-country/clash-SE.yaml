@@ -12,18 +12,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - aceo
-  server: 2.26.124.209
+  server: 88.216.130.34
   port: 443
   udp: true
   type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
-  flow: xtls-rprx-vision
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
   tls: true
   reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
+    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
+    short-id: 349f9f0a3b3c50ea
+  servername: push.shiftsforge.com
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 (Sweden) 03 - aceo
   server: 138.199.55.246
   port: 52014
@@ -36,21 +38,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: ios
 - name: 🇸🇪 瑞典 (Sweden) 04 - aceo
-  server: 144.31.179.240
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 53a4299b-a60b-45d6-9fe9-39faf925ba59
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 05 - aceo
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -62,19 +51,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 06 - aceo
-  server: 62.93.166.184
-  port: 1270
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 05 - aceo
+  server: 2.26.124.209
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07 - aceo
+  reality-opts:
+    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
+    short-id: '54325343'
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 06 - aceo
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -87,6 +78,28 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 07 - aceo
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 08 - aceo
+  server: 5.178.109.174
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,6 +112,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 - aceo
   - 🇸🇪 瑞典 (Sweden) 06 - aceo
   - 🇸🇪 瑞典 (Sweden) 07 - aceo
+  - 🇸🇪 瑞典 (Sweden) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -111,5 +125,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 - aceo
   - 🇸🇪 瑞典 (Sweden) 06 - aceo
   - 🇸🇪 瑞典 (Sweden) 07 - aceo
+  - 🇸🇪 瑞典 (Sweden) 08 - aceo
 rules:
 - MATCH,PROXIES
