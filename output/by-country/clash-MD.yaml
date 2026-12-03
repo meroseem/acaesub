@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 - aceo
-  server: 153.76.190.31
-  port: 2083
+- name: 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
+  server: 188.225.44.208
+  port: 443
   udp: true
   type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   tls: true
-  servername: speedtestmark.com
+  servername: origin.dgmasterai.org
   skip-cert-verify: false
   client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /vless-ws
+  network: grpc
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
 rules:
 - MATCH,PROXIES

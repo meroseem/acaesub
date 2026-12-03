@@ -5,21 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - aceo",
-      "server": "109.123.227.30",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo",
+      "server": "188.225.44.208",
       "server_port": 443,
-      "uuid": "a2fe6247-e0af-33e4-ffc8-32102454c573",
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
       "tls": {
         "enabled": true,
-        "server_name": "xray-e2vfrajc-workspace-obdg27.cloady.io",
-        "insecure": false
+        "server_name": "origin.dgmasterai.org",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       },
       "transport": {
-        "type": "ws",
-        "path": "/a1d5764573bf8925",
-        "headers": {
-          "Host": "xray-e2vfrajc-workspace-obdg27.cloady.io"
-        }
+        "type": "grpc",
+        "service_name": "rpc.v2.ObjectService"
       }
     },
     {
@@ -27,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - aceo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - aceo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
