@@ -5,45 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - aceo
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - aceo
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: speedtest.tinkoff.ru
+  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
 rules:
 - MATCH,PROXIES
