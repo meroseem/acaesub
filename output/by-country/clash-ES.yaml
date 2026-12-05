@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - aceo
+  server: 5.188.181.201
+  port: 9054
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇪🇸 西班牙 (Spain) 02 - aceo
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 03 - aceo
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -16,19 +30,6 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 02 - aceo
-  server: 179.255.176.26
-  port: 20113
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
-    short-id: fcfff30694e4a94b
-  servername: betmenvpn.store
-  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +37,7 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01 - aceo
   - 🇪🇸 西班牙 (Spain) 02 - aceo
+  - 🇪🇸 西班牙 (Spain) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +45,6 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 (Spain) 01 - aceo
   - 🇪🇸 西班牙 (Spain) 02 - aceo
+  - 🇪🇸 西班牙 (Spain) 03 - aceo
 rules:
 - MATCH,PROXIES

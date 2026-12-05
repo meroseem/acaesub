@@ -5,7 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - aceo
-  server: 103.246.219.152
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - aceo
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
+  server: sky1.tw.fastline0927.com
   port: 443
   udp: true
   type: vless
@@ -16,30 +33,14 @@ proxies:
     public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
     short-id: 5524f861c3b5d537
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - aceo
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: css.rbxcdn.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - aceo
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - aceo
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES

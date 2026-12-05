@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇨🇳 CN 01 - aceo",
-      "server": "103.115.17.193",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
+      "server": "47.254.200.156",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "3f0WaDdGrH08WaAjYUSHsn"
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

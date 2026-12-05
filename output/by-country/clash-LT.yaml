@@ -1,0 +1,42 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  server: 195.238.126.84
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+  server: lt.glassgrove.cloud
+  port: 443
+  udp: true
+  type: vless
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
+    short-id: a1ab5a56bcca15
+  servername: lt.glassgrove.cloud
+  client-fingerprint: ''
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+rules:
+- MATCH,PROXIES

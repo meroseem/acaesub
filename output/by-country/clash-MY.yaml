@@ -4,25 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - aceo
-  server: fw.amazingworld.cfd
-  port: 2087
+- name: 🇲🇾 马来西亚 (Malaysia) 01 - aceo
+  server: 47.254.200.156
+  port: 443
   udp: true
-  type: vmess
-  uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
-  alterId: 0
-  cipher: auto
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
 rules:
 - MATCH,PROXIES
