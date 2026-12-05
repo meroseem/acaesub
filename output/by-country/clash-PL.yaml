@@ -16,34 +16,6 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: waw.projectcube.tech
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
-  tls: true
-  reality-opts:
-    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
-    short-id: 4a5f04a5ea205fc3
-  servername: waw.projectcube.tech
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 144.31.171.20
-  port: 443
-  udp: true
-  type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 04 - aceo
   server: 150.251.113.34
   port: 443
   udp: true
@@ -63,8 +35,6 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01 - aceo
   - 🇵🇱 波兰 (Poland) 02 - aceo
-  - 🇵🇱 波兰 (Poland) 03 - aceo
-  - 🇵🇱 波兰 (Poland) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,7 +42,5 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01 - aceo
   - 🇵🇱 波兰 (Poland) 02 - aceo
-  - 🇵🇱 波兰 (Poland) 03 - aceo
-  - 🇵🇱 波兰 (Poland) 04 - aceo
 rules:
 - MATCH,PROXIES

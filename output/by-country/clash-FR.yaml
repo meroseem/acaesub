@@ -5,35 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - aceo
-  server: 23.162.152.22
+  server: 198.244.201.129
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02 - aceo
-  server: 167.17.64.27
+  server: 198.244.202.215
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03 - aceo
-  server: 167.17.64.22
-  port: 19999
+  server: 62.210.101.87
+  port: 19327
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-128-gcm
+  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
 - name: 🇫🇷 法国 (France) 04 - aceo
-  server: 79.137.99.183
+  server: 167.17.64.175
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 05 - aceo
-  server: 38.109.228.110
+  server: 167.17.64.27
   port: 19999
   udp: true
   type: ss
@@ -47,42 +47,27 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 07 - aceo
-  server: 62.210.101.87
-  port: 19327
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
-- name: 🇫🇷 法国 (France) 08 - aceo
-  server: 167.17.64.175
+  server: 38.109.228.110
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 08 - aceo
+  server: 23.162.152.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
 - name: 🇫🇷 法国 (France) 09 - aceo
-  server: 46.105.222.155
-  port: 1270
+  server: 23.162.152.22
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 10 - aceo
-  server: 23.162.152.127
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 11 - aceo
   server: 138.124.70.41
   port: 14430
   udp: true
@@ -93,6 +78,19 @@ proxies:
     path: /vless
     headers:
       Host: 138.124.70.41
+- name: 🇫🇷 法国 (France) 11 - aceo
+  server: 62.210.91.10
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: ''
 - name: 🇫🇷 法国 (France) 12 - aceo
   server: 79.137.99.183
   port: 1270
@@ -105,39 +103,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 13 - aceo
-  server: 167.17.64.42
-  port: 52014
+  server: 46.105.222.157
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 14 - aceo
-  server: 62.210.91.10
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 15 - aceo
-  server: 23.162.152.245
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-- name: 🇫🇷 法国 (France) 16 - aceo
   server: 172.99.189.133
   port: 52014
   udp: true
@@ -149,9 +125,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 17 - aceo
-  server: 46.105.222.157
+  client-fingerprint: random
+- name: 🇫🇷 法国 (France) 15 - aceo
+  server: 172.99.189.239
   port: 1270
   udp: true
   type: vmess
@@ -161,6 +137,32 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 16 - aceo
+  server: 145.223.68.58
+  port: 443
+  udp: true
+  type: vless
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: a44ff7d2e80213c2
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 17 - aceo
+  server: 167.17.64.42
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇫🇷 法国 (France) 18 - aceo
   server: 62.210.91.2
   port: 23576
@@ -175,26 +177,6 @@ proxies:
   servername: fuck.rkn
   client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 19 - aceo
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 20 - aceo
-  server: 88.151.197.87
-  port: 2025
-  udp: true
-  type: vless
-  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇫🇷 法国 (France) 21 - aceo
   server: 167.17.64.176
   port: 52014
   udp: true
@@ -206,8 +188,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: edge
-- name: 🇫🇷 法国 (France) 22 - aceo
+  client-fingerprint: ios
+- name: 🇫🇷 法国 (France) 20 - aceo
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 21 - aceo
   server: ov-france1.09vpn.com
   port: 80
   udp: true
@@ -218,32 +211,7 @@ proxies:
     path: /vless/
     headers:
       Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 23 - aceo
-  server: ov-france1.09vpn.com
-  port: 80
-  udp: true
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 24 - aceo
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 25 - aceo
-  server: 198.244.202.215
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 26 - aceo
+- name: 🇫🇷 法国 (France) 22 - aceo
   server: 161.97.160.224
   port: 443
   udp: true
@@ -256,6 +224,22 @@ proxies:
     short-id: e6
   servername: passport.yandex.ru
   client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 23 - aceo
+  server: 167.17.64.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 24 - aceo
+  server: 88.151.197.87
+  port: 2025
+  udp: true
+  type: vless
+  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -285,8 +269,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 22 - aceo
   - 🇫🇷 法国 (France) 23 - aceo
   - 🇫🇷 法国 (France) 24 - aceo
-  - 🇫🇷 法国 (France) 25 - aceo
-  - 🇫🇷 法国 (France) 26 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -316,7 +298,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 22 - aceo
   - 🇫🇷 法国 (France) 23 - aceo
   - 🇫🇷 法国 (France) 24 - aceo
-  - 🇫🇷 法国 (France) 25 - aceo
-  - 🇫🇷 法国 (France) 26 - aceo
 rules:
 - MATCH,PROXIES

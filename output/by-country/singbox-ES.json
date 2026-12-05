@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 01 - aceo",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 02 - aceo",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - aceo",
+      "tag": "🇪🇸 西班牙 (Spain) 01 - aceo",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -30,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -40,8 +24,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 02 - aceo",
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
+    },
+    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 04 - aceo",
+      "tag": "🇪🇸 西班牙 (Spain) 03 - aceo",
       "server": "179.255.176.26",
       "server_port": 20113,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -61,35 +53,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - aceo",
-      "server": "194.87.45.118",
-      "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "tls": {
-        "enabled": true,
-        "server_name": "3146e2t.es15.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04",
-          "short_id": "3989d4c92a195470"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01 - aceo",
         "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo",
-        "🇪🇸 西班牙 (Spain) 04 - aceo",
-        "🇪🇸 西班牙 (Spain) 05 - aceo"
+        "🇪🇸 西班牙 (Spain) 03 - aceo"
       ]
     },
     {
@@ -98,9 +68,7 @@
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01 - aceo",
         "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo",
-        "🇪🇸 西班牙 (Spain) 04 - aceo",
-        "🇪🇸 西班牙 (Spain) 05 - aceo"
+        "🇪🇸 西班牙 (Spain) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
