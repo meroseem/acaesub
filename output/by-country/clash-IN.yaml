@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - aceo
-  server: 13.140.56.100
-  port: 14430
+  server: 194.61.31.126
+  port: 2053
   udp: true
   type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
+  tls: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 02 - aceo
   server: 178.212.35.198
   port: 443
@@ -27,18 +28,6 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - aceo
-  server: 194.61.31.126
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
-  tls: true
-  reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇮🇳 印度 (India) 01 - aceo
   - 🇮🇳 印度 (India) 02 - aceo
-  - 🇮🇳 印度 (India) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇮🇳 印度 (India) 01 - aceo
   - 🇮🇳 印度 (India) 02 - aceo
-  - 🇮🇳 印度 (India) 03 - aceo
 rules:
 - MATCH,PROXIES

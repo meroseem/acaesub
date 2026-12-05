@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo",
-      "server": "rtifgjdr.df6h451rh.xin",
+      "type": "shadowsocks",
+      "tag": "🇨🇳 CN 01 - aceo",
+      "server": "103.115.17.193",
       "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
+      "method": "chacha20-ietf-poly1305",
+      "password": "3f0WaDdGrH08WaAjYUSHsn"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo"
+        "🇨🇳 CN 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo"
+        "🇨🇳 CN 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
