@@ -5,13 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - aceo
+  server: 5.188.181.201
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇪🇸 西班牙 (Spain) 02 - aceo
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 02 - aceo
+- name: 🇪🇸 西班牙 (Spain) 03 - aceo
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 04 - aceo
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -22,32 +36,7 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇪🇸 西班牙 (Spain) 03 - aceo
-  server: 13.143.137.15
-  port: 31001
-  udp: true
-  type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
-    short-id: 5bc6cbb663c9561d
-  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 04 - aceo
-  server: 196.242.3.9
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select

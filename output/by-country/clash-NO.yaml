@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01 - aceo
-  server: lt.glassgrove.cloud
+- name: 🇳🇴 挪威 (Norway) 01 - aceo
+  server: 91.217.206.61
   port: 443
   udp: true
   type: vless
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
-    short-id: a1ab5a56bcca15
-  servername: lt.glassgrove.cloud
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  servername: no2.starmy.store
   client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇳🇴 挪威 (Norway) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇳🇴 挪威 (Norway) 01 - aceo
 rules:
 - MATCH,PROXIES
