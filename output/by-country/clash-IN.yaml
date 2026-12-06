@@ -15,7 +15,7 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 02 - aceo
   server: 178.212.35.198
   port: 443
@@ -39,6 +39,18 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 04 - aceo
+  server: cdn2.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn2.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +59,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - aceo
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
+  - 🇮🇳 印度 (India) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +68,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - aceo
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
+  - 🇮🇳 印度 (India) 04 - aceo
 rules:
 - MATCH,PROXIES

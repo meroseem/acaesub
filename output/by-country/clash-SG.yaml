@@ -5,70 +5,70 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - aceo
-  server: 172.237.73.233
-  port: 1080
+  server: 104.17.3.81
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 770ba7f9cee948518cb7d17b687e0542
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  tls: true
+  servername: nautica-cff.kloningstrife002.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /138.2.74.219-28616
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
 - name: 🇸🇬 新加坡 (Singapore) 02 - aceo
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 - aceo
   server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 04 - aceo
-  server: 149.88.23.207
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 05 - aceo
-  server: 128.1.186.132
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 06 - aceo
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 07 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 03 - aceo
   server: 149.88.107.47
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 08 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 04 - aceo
   server: 149.88.106.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 09 - aceo
-  server: 128.199.172.224
+- name: 🇸🇬 新加坡 (Singapore) 05 - aceo
+  server: 68.183.227.45
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 10 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 06 - aceo
+  server: 172.237.73.233
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 770ba7f9cee948518cb7d17b687e0542
+- name: 🇸🇬 新加坡 (Singapore) 07 - aceo
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 08 - aceo
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 09 - aceo
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -76,51 +76,69 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 10 - aceo
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 11 - aceo
-  server: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
-  port: 443
+  server: sg.sth-outline.giize.com
+  port: 1081
   udp: true
-  type: hysteria2
-  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
-  sni: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -W2B5aIckISJpMBMz-NaTw
 - name: 🇸🇬 新加坡 (Singapore) 12 - aceo
-  server: 45.32.126.249
-  port: 443
+  server: 128.1.186.132
+  port: 8080
   udp: true
-  type: vless
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
-    short-id: aac3e885ab704d81
-  servername: www.microsoft.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 13 - aceo
-  server: 156.59.254.122
-  port: 443
+  server: 149.88.107.51
+  port: 1270
   udp: true
-  type: hysteria2
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
-  sni: sg.zen.fastline0927.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 14 - aceo
-  server: 68.183.235.240
+  server: 68.183.227.4
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 15 - aceo
-  server: 138.2.73.238
-  port: 50160
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 16 - aceo
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 17 - aceo
+  server: d76d9c76-tpwo00-tr6hvd-tng5.sg7.hyhuawei.com
+  port: 443
   udp: true
   type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: www.bing.com
+  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
+  sni: d76d9c76-tpwo00-tr6hvd-tng5.sg7.hyhuawei.com
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 16 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 18 - aceo
   server: 134.185.81.5
   port: 47881
   udp: true
@@ -133,14 +151,7 @@ proxies:
     short-id: 38d72071
   servername: www.tesla.com
   client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 17 - aceo
-  server: 68.183.235.122
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 18 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 19 - aceo
   server: 149.88.106.72
   port: 52014
   udp: true
@@ -152,39 +163,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 19 - aceo
-  server: 144.172.85.49
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8
-    short-id: c76239986946076a
-  servername: www.detik.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 20 - aceo
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 21 - aceo
-  server: 149.88.107.51
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 22 - aceo
   server: 47.84.226.221
   port: 443
   udp: true
@@ -197,26 +177,43 @@ proxies:
     short-id: e1c483f9d4437d42
   servername: www.samsung.com
   client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 23 - aceo
-  server: 128.1.186.73
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 21 - aceo
+  server: 156.59.254.122
+  port: 443
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 24 - aceo
-  server: 140.245.113.33
+  type: hysteria2
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  sni: sg.zen.fastline0927.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 22 - aceo
+  server: 45.32.126.249
   port: 443
   udp: true
   type: vless
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  servername: learn.microsoft.com
-  client-fingerprint: firefox
+    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+    short-id: aac3e885ab704d81
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 23 - aceo
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 24 - aceo
+  server: matrix.phonicsindia.mobi
+  port: 48994
+  udp: true
+  type: trojan
+  password: Z5lvhmLqSc
+  sni: matrix.phonicsindia.mobi
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 25 - aceo
   server: 206.206.78.36
   port: 443
@@ -231,14 +228,20 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: firefox
 - name: 🇸🇬 新加坡 (Singapore) 26 - aceo
-  server: 68.183.227.236
-  port: 8080
+  server: 144.172.85.49
+  port: 443
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8
+    short-id: c76239986946076a
+  servername: www.detik.com
+  client-fingerprint: firefox
 - name: 🇸🇬 新加坡 (Singapore) 27 - aceo
-  server: support.zoom.us
+  server: 188.114.99.137
   port: 80
   udp: true
   type: vless
@@ -249,6 +252,32 @@ proxies:
     headers:
       Host: sg2.encryzon.com
 - name: 🇸🇬 新加坡 (Singapore) 28 - aceo
+  server: 140.245.113.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 29 - aceo
+  server: 147.93.173.45
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 30 - aceo
   server: 172.67.191.35
   port: 443
   udp: true
@@ -263,8 +292,24 @@ proxies:
     path: /ws
     headers:
       Host: cdn.plumstatic.com
-- name: 🇸🇬 新加坡 (Singapore) 29 - aceo
-  server: 170.114.52.2
+- name: 🇸🇬 新加坡 (Singapore) 31 - aceo
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 32 - aceo
+  server: www.zoom.us
   port: 443
   udp: true
   type: vless
@@ -272,7 +317,6 @@ proxies:
   tls: true
   servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /
@@ -312,6 +356,9 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 27 - aceo
   - 🇸🇬 新加坡 (Singapore) 28 - aceo
   - 🇸🇬 新加坡 (Singapore) 29 - aceo
+  - 🇸🇬 新加坡 (Singapore) 30 - aceo
+  - 🇸🇬 新加坡 (Singapore) 31 - aceo
+  - 🇸🇬 新加坡 (Singapore) 32 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -346,5 +393,8 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 27 - aceo
   - 🇸🇬 新加坡 (Singapore) 28 - aceo
   - 🇸🇬 新加坡 (Singapore) 29 - aceo
+  - 🇸🇬 新加坡 (Singapore) 30 - aceo
+  - 🇸🇬 新加坡 (Singapore) 31 - aceo
+  - 🇸🇬 新加坡 (Singapore) 32 - aceo
 rules:
 - MATCH,PROXIES
