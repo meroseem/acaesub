@@ -39,7 +39,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -49,23 +49,22 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - aceo",
-      "server": "45.145.56.87",
-      "server_port": 443,
-      "uuid": "6ff8a124-831e-457f-b63b-1a87f82fe2cf",
+      "server": "196.196.149.13",
+      "server_port": 25661,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de.omgcloud.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "drive-spain.peregrine-sub.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
+          "short_id": "515609a16c7e755d"
         }
-      },
-      "transport": {
-        "type": "grpc"
       }
     },
     {
@@ -77,7 +76,11 @@
       "tls": {
         "enabled": true,
         "server_name": "de5.omgcloud.ru",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc"

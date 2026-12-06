@@ -4,58 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
-      "server": "179.43.156.121",
+      "server": "47.254.200.156",
       "server_port": 443,
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-      "tls": {
-        "enabled": true,
-        "server_name": "44-ml-2.ccc4vortex.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "44-ml-2.ccc4vortex.top"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - aceo",
-      "server": "62.171.141.237",
-      "server_port": 2053,
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-      "tls": {
-        "enabled": true,
-        "server_name": "44-ml-2.ccc4vortex.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "44-ml-2.ccc4vortex.top"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 02 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 02 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,76 +6,46 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 01 - aceo",
+      "server": "3.36.122.11",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 - aceo",
       "server": "13.124.183.182",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
     },
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 02 - aceo",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 03 - aceo",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 04 - aceo",
-      "server": "27.102.129.91",
-      "server_port": 443,
-      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "erp.earsheen.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
-          "short_id": "0a8811f9c2090394"
-        }
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 05 - aceo",
+      "tag": "🇰🇷 韩国 (South Korea) 03 - aceo",
       "server": "152.70.237.123",
       "server_port": 2053,
       "password": "maintell",
       "tls": {
         "enabled": true,
-        "server_name": "152.70.237.123",
+        "server_name": "bing.comsocks5://152.70.237.238:3128",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 04 - aceo",
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 06 - aceo",
+      "tag": "🇰🇷 韩国 (South Korea) 05 - aceo",
       "server": "151.245.106.49",
       "server_port": 2053,
       "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
@@ -94,14 +64,39 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 06 - aceo",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 07 - aceo",
-      "server": "132.226.226.189",
+      "server": "132.145.80.230",
+      "server_port": 80,
+      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "kr02.a0a.xyz"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 08 - aceo",
+      "server": "152.67.200.82",
       "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
+      "password": "3d7634af8cb2c6cb4bac1c0efad8b43d",
       "tls": {
         "enabled": true,
-        "server_name": "132.226.226.189",
+        "server_name": "152.67.200.82",
         "insecure": true
       }
     },
@@ -116,7 +111,8 @@
         "🇰🇷 韩国 (South Korea) 04 - aceo",
         "🇰🇷 韩国 (South Korea) 05 - aceo",
         "🇰🇷 韩国 (South Korea) 06 - aceo",
-        "🇰🇷 韩国 (South Korea) 07 - aceo"
+        "🇰🇷 韩国 (South Korea) 07 - aceo",
+        "🇰🇷 韩国 (South Korea) 08 - aceo"
       ]
     },
     {
@@ -129,7 +125,8 @@
         "🇰🇷 韩国 (South Korea) 04 - aceo",
         "🇰🇷 韩国 (South Korea) 05 - aceo",
         "🇰🇷 韩国 (South Korea) 06 - aceo",
-        "🇰🇷 韩国 (South Korea) 07 - aceo"
+        "🇰🇷 韩国 (South Korea) 07 - aceo",
+        "🇰🇷 韩国 (South Korea) 08 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
