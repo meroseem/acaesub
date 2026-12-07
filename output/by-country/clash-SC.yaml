@@ -30,6 +30,14 @@ proxies:
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
   client-fingerprint: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
+  server: 156.226.174.41
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +45,7 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - aceo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +53,6 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - aceo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - aceo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - aceo
 rules:
 - MATCH,PROXIES

@@ -5,14 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - aceo
+  server: 47.250.135.244
+  port: 10000
+  udp: true
+  type: vmess
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+- name: 🇲🇾 马来西亚 (Malaysia) 02 - aceo
+  server: 47.250.217.116
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 03 - aceo
   server: 47.254.200.156
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇲🇾 马来西亚 (Malaysia) 02 - aceo
-  server: 47.250.217.116
+- name: 🇲🇾 马来西亚 (Malaysia) 04 - aceo
+  server: 47.250.209.214
   port: 443
   udp: true
   type: ss
@@ -25,6 +40,8 @@ proxy-groups:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
   - 🇲🇾 马来西亚 (Malaysia) 02 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 03 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +49,7 @@ proxy-groups:
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
   - 🇲🇾 马来西亚 (Malaysia) 02 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 03 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 04 - aceo
 rules:
 - MATCH,PROXIES
