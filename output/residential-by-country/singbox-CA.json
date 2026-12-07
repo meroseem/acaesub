@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - aceo",
-      "server": "170.168.43.28",
+      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo",
+      "server": "184.107.141.234",
       "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
+      "uuid": "bf4d05cd-d7b3-44c5-96d2-7588d771f6ec",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
-          "short_id": "c8ac2d3510a3907b"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 保加利亚 (Bulgaria) 01 - aceo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 保加利亚 (Bulgaria) 01 - aceo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
