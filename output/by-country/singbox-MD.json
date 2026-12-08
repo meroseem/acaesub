@@ -5,25 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo",
-      "server": "184.107.141.234",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo",
+      "server": "89.35.14.41",
       "server_port": 443,
-      "uuid": "bf4d05cd-d7b3-44c5-96d2-7588d771f6ec",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev",
+        "server_name": "feeds-k8uw.sagereef.org",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
-        }
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
       }
     },
     {
@@ -31,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
