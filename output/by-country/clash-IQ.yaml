@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 - aceo
-  server: 91.217.206.61
+- name: 🇮🇶 IQ 01 - aceo
+  server: gm2.cdnbeelinebp.space
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  servername: no2.starmy.store
-  client-fingerprint: ''
+    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
+    short-id: 072e288e84e5dd58
+  servername: gm2.cdnbeelinebp.space
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 - aceo
+  - 🇮🇶 IQ 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 - aceo
+  - 🇮🇶 IQ 01 - aceo
 rules:
 - MATCH,PROXIES

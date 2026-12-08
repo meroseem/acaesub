@@ -5,14 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - aceo
-  server: 176.114.83.152
+  server: 187.55.160.228
   port: 443
   udp: true
-  type: hysteria2
-  password: dafa26f4-b0d0-0001-a1f4-ee55881bcf2b
-  sni: jtchadonbqilwqtxuk.fcloudservices.site
-  skip-cert-verify: true
+  type: vless
+  uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
+  tls: true
+  servername: dune-vale.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: yjeyys0xs3d98qcd
 - name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -20,14 +32,18 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
-  server: 176.114.83.153
+- name: 🇷🇺 俄罗斯 (Russia) 04 - aceo
+  server: 196.196.148.85
   port: 443
   udp: true
-  type: hysteria2
-  password: 486b453a-f004-0001-ad06-c6ef870ba8a8
-  sni: lazpynmupcjfvkguwy.fcloudservices.site
-  skip-cert-verify: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +52,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
   - 🇷🇺 俄罗斯 (Russia) 03 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +61,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
   - 🇷🇺 俄罗斯 (Russia) 03 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
 rules:
 - MATCH,PROXIES
