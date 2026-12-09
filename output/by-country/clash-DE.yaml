@@ -5,66 +5,99 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - aceo
+  server: 172.67.68.132
+  port: 2083
+  udp: true
+  type: vless
+  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
+  tls: true
+  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+- name: 🇩🇪 德国 (Germany) 02 - aceo
+  server: 136.176.66.193
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+- name: 🇩🇪 德国 (Germany) 03 - aceo
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪 德国 (Germany) 04 - aceo
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 05 - aceo
+  server: 8.220.81.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 06 - aceo
+  server: 35.180.210.22
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 07 - aceo
   server: 193.108.116.98
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 02 - aceo
-  server: 163.245.42.56
+- name: 🇩🇪 德国 (Germany) 08 - aceo
+  server: 15.237.216.112
   port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 03 - aceo
-  server: 62.60.217.179
-  port: 5201
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: BNDtU91x8eOgexH9fnkWAA==
-- name: 🇩🇪 德国 (Germany) 04 - aceo
-  server: 193.108.117.61
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 05 - aceo
-  server: 216.106.187.170
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 09 - aceo
+  server: 34.251.50.14
   port: 443
   udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 06 - aceo
-  server: n-eu-kdcs.cedarloopsync.com
-  port: 3444
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 10 - aceo
+  server: 62.60.217.179
+  port: 8889
+  udp: true
+  type: vmess
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 11 - aceo
+  server: 172.66.44.124
+  port: 8443
   udp: true
   type: vless
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
-  flow: xtls-rprx-vision
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
   tls: true
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: ee51be1a0a1a8ca7
-  servername: cdn.jsdelivr.net
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 07 - aceo
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: randomized
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇩🇪 德国 (Germany) 12 - aceo
   server: 9.247.23.209
   port: 443
   udp: true
@@ -76,18 +109,71 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 08 - aceo
-  server: 193.108.119.87
-  port: 1270
+- name: 🇩🇪 德国 (Germany) 13 - aceo
+  server: 163.245.42.56
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 14 - aceo
+  server: 151.241.173.122
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 15 - aceo
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 16 - aceo
+  server: 178.104.236.189
+  port: 8455
+  udp: true
+  type: vless
+  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 17 - aceo
+  server: 45.139.196.60
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: cache.oneokser.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 09 - aceo
+- name: 🇩🇪 德国 (Germany) 18 - aceo
+  server: 216.106.187.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 19 - aceo
   server: 172.104.240.130
   port: 8080
   udp: true
@@ -100,7 +186,15 @@ proxies:
     path: /vmess
     headers:
       Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 10 - aceo
+- name: 🇩🇪 德国 (Germany) 20 - aceo
+  server: 45.139.196.53
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: us.oneokser.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 21 - aceo
   server: 91.107.169.224
   port: 80
   udp: true
@@ -109,16 +203,33 @@ proxies:
   alterId: 0
   cipher: auto
   network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 11 - aceo
-  server: ov-germany1.09vpn.com
-  port: 80
+- name: 🇩🇪 德国 (Germany) 22 - aceo
+  server: 193.108.117.61
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 23 - aceo
+  server: 162.159.135.42
+  port: 443
   udp: true
   type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+  tls: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless/
-- name: 🇩🇪 德国 (Germany) 12 - aceo
+    path: /sync
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+- name: 🇩🇪 德国 (Germany) 24 - aceo
   server: 185.177.229.95
   port: 1270
   udp: true
@@ -129,68 +240,225 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 13 - aceo
-  server: 151.241.173.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 14 - aceo
-  server: 136.176.66.193
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-- name: 🇩🇪 德国 (Germany) 15 - aceo
-  server: 179.254.148.55
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: ger4.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 16 - aceo
-  server: 31.58.118.183
+- name: 🇩🇪 德国 (Germany) 25 - aceo
+  server: 45.139.196.56
   port: 443
   udp: true
   type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: edge1.oneokser.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 17 - aceo
-  server: 146.103.42.6
-  port: 9543
+- name: 🇩🇪 德国 (Germany) 26 - aceo
+  server: 45.139.196.59
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: proxy.oneokser.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 27 - aceo
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 3444
   udp: true
   type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: ee51be1a0a1a8ca7
+  servername: cdn.jsdelivr.net
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 28 - aceo
+  server: 185.248.143.193
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1424f95b-c05f-43c8-b43c-6eb6c8f87066
+  flow: xtls-rprx-vision
+  tls: true
+  servername: guoshuaitkdg2.chujunwenhua.cc
+  skip-cert-verify: true
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 29 - aceo
+  server: 91.107.185.86
+  port: 16893
+  udp: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  tls: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 18 - aceo
-  server: 34.251.50.14
+- name: 🇩🇪 德国 (Germany) 30 - aceo
+  server: leviko-de6637.shopingggg.ir
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 31 - aceo
+  server: 144.31.125.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  servername: www.intel.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 32 - aceo
+  server: leviko-de4263.shopingggg.ir
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 33 - aceo
+  server: 193.108.119.87
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 34 - aceo
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 35 - aceo
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: 05f38d9594e5b99b
+  servername: n-eu-kdcs.cedarloopsync.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 36 - aceo
+  server: 46.62.152.237
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 37 - aceo
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  udp: true
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  sni: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 38 - aceo
+  server: 191.217.215.228
+  port: 2096
+  udp: true
+  type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  servername: st3b6e5.rumedia-cdn.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 39 - aceo
+  server: 195.206.235.202
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 40 - aceo
+  server: leviko-de0601.shopingggg.ir
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 19 - aceo
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 41 - aceo
+  server: 213.202.208.199
+  port: 7001
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇩🇪 德国 (Germany) 42 - aceo
+  server: 91.107.188.129
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 (Germany) 43 - aceo
+  server: 57.129.41.216
+  port: 80
+  udp: true
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 44 - aceo
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 45 - aceo
   server: 216.106.187.137
   port: 443
   udp: true
@@ -204,170 +472,14 @@ proxies:
   network: ws
   ws-opts:
     path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 20 - aceo
-  server: 146.70.20.147
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 21 - aceo
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  udp: true
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 22 - aceo
-  server: n-eu-kdcs.cedarloopsync.com
-  port: 10443
-  udp: true
-  type: vless
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
-  tls: true
-  servername: n-eu-kdcs.cedarloopsync.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws-vless-free
-    headers:
-      Host: n-eu-kdcs.cedarloopsync.com
-- name: 🇩🇪 德国 (Germany) 23 - aceo
-  server: sclass-c2.catcat321.com
+- name: 🇩🇪 德国 (Germany) 46 - aceo
+  server: 157.254.38.210
   port: 20003
   udp: true
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 24 - aceo
-  server: vlesse.fsonwon.tech
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vlesse.fsonwon.tech
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 25 - aceo
-  server: 89.150.40.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: 🇩🇪 德国 (Germany) 26 - aceo
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 (Germany) 27 - aceo
-  server: 172.64.150.13
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 28 - aceo
-  server: 45.86.158.161
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng
-    short-id: b6bad1d8c4bb927c
-  servername: 3b7aa1g.de15.hopnode.icu
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 70cb2491eae5
-- name: 🇩🇪 德国 (Germany) 29 - aceo
-  server: 152.53.182.222
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: safari
-- name: 🇩🇪 德国 (Germany) 30 - aceo
-  server: 46.62.152.237
-  port: 8009
-  udp: true
-  type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  tls: true
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 31 - aceo
-  server: 191.217.215.228
-  port: 2096
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  servername: st3b6e5.rumedia-cdn.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-- name: 🇩🇪 德国 (Germany) 32 - aceo
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 33 - aceo
-  server: 178.105.180.142
-  port: 4443
-  udp: true
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-- name: 🇩🇪 德国 (Germany) 34 - aceo
-  server: 47.254.149.88
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -407,6 +519,18 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 32 - aceo
   - 🇩🇪 德国 (Germany) 33 - aceo
   - 🇩🇪 德国 (Germany) 34 - aceo
+  - 🇩🇪 德国 (Germany) 35 - aceo
+  - 🇩🇪 德国 (Germany) 36 - aceo
+  - 🇩🇪 德国 (Germany) 37 - aceo
+  - 🇩🇪 德国 (Germany) 38 - aceo
+  - 🇩🇪 德国 (Germany) 39 - aceo
+  - 🇩🇪 德国 (Germany) 40 - aceo
+  - 🇩🇪 德国 (Germany) 41 - aceo
+  - 🇩🇪 德国 (Germany) 42 - aceo
+  - 🇩🇪 德国 (Germany) 43 - aceo
+  - 🇩🇪 德国 (Germany) 44 - aceo
+  - 🇩🇪 德国 (Germany) 45 - aceo
+  - 🇩🇪 德国 (Germany) 46 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -446,5 +570,17 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 32 - aceo
   - 🇩🇪 德国 (Germany) 33 - aceo
   - 🇩🇪 德国 (Germany) 34 - aceo
+  - 🇩🇪 德国 (Germany) 35 - aceo
+  - 🇩🇪 德国 (Germany) 36 - aceo
+  - 🇩🇪 德国 (Germany) 37 - aceo
+  - 🇩🇪 德国 (Germany) 38 - aceo
+  - 🇩🇪 德国 (Germany) 39 - aceo
+  - 🇩🇪 德国 (Germany) 40 - aceo
+  - 🇩🇪 德国 (Germany) 41 - aceo
+  - 🇩🇪 德国 (Germany) 42 - aceo
+  - 🇩🇪 德国 (Germany) 43 - aceo
+  - 🇩🇪 德国 (Germany) 44 - aceo
+  - 🇩🇪 德国 (Germany) 45 - aceo
+  - 🇩🇪 德国 (Germany) 46 - aceo
 rules:
 - MATCH,PROXIES

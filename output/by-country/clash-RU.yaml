@@ -16,6 +16,16 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  server: 81.177.219.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  tls: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -23,19 +33,6 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
-  server: 9a7c6ct.msk5.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
