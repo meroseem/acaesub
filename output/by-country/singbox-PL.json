@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - aceo",
       "server": "217.30.10.44",
-      "server_port": 9006,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
@@ -22,16 +22,16 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03 - aceo",
-      "server": "144.31.171.12",
+      "server": "144.31.171.20",
       "server_port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -39,20 +39,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇵🇱 波兰 (Poland) 04 - aceo",
-      "server": "151.115.101.137",
-      "server_port": 443,
-      "password": "h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.24ip.me",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 05 - aceo",
+      "tag": "🇵🇱 波兰 (Poland) 04 - aceo",
       "server": "45.92.143.22",
       "server_port": 443,
       "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
@@ -67,6 +55,26 @@
           "enabled": true,
           "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
           "short_id": "1463e3da6fb051f8"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 (Poland) 05 - aceo",
+      "server": "151.115.101.137",
+      "server_port": 443,
+      "password": "2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.24ip.me",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },

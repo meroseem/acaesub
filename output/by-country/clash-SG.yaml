@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - aceo
-  server: 149.88.107.74
+  server: 149.88.106.74
   port: 19999
   udp: true
   type: ss
@@ -19,26 +19,27 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 03 - aceo
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 - aceo
   server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 05 - aceo
-  server: 68.183.235.122
+- name: 🇸🇬 新加坡 (Singapore) 04 - aceo
+  server: 68.183.227.4
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 05 - aceo
+  server: 149.88.23.202
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 06 - aceo
   server: 129.150.59.74
   port: 14384
@@ -47,35 +48,81 @@ proxies:
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
 - name: 🇸🇬 新加坡 (Singapore) 07 - aceo
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 08 - aceo
-  server: 149.88.23.207
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 09 - aceo
-  server: leviko-sg1123.shopingggg.ir
+  server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 08 - aceo
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 09 - aceo
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 10 - aceo
+  server: 47.84.226.221
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 11 - aceo
   server: 128.1.186.132
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 11 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 12 - aceo
+  server: 149.88.106.72
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 13 - aceo
+  server: 13.212.215.138
+  port: 443
+  udp: true
+  type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 14 - aceo
+  server: 134.185.81.5
+  port: 47881
+  udp: true
+  type: vless
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4
+    short-id: 38d72071
+  servername: www.tesla.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 15 - aceo
   server: 13.212.58.68
   port: 443
   udp: true
@@ -83,20 +130,7 @@ proxies:
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   sni: vpn-sg-001.fastervpn.world
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 12 - aceo
-  server: 163.128.98.104
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 13 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 16 - aceo
   server: 66.90.116.78
   port: 443
   udp: true
@@ -109,91 +143,23 @@ proxies:
     short-id: e148f71a25c7f167
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 14 - aceo
-  server: 142.249.63.51
-  port: 443
-  udp: true
-  type: vless
-  uuid: e627a516-1933-4eb0-aab9-8bc5083ddc7c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4
-    short-id: 75f8e8aa8cebf3d9
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 15 - aceo
-  server: 13.212.215.138
-  port: 443
-  udp: true
-  type: hysteria2
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  sni: vpn-sg-001.fastervpn.world
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 16 - aceo
-  server: 149.88.23.202
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 17 - aceo
-  server: 206.206.78.36
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
-    short-id: 133a3f10a1581047
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 18 - aceo
-  server: 18.143.172.78
-  port: 443
-  udp: true
-  type: hysteria2
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  sni: vpn-sg-001.fastervpn.world
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 19 - aceo
-  server: 47.84.226.221
-  port: 443
-  udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 20 - aceo
-  server: 163.128.98.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 21 - aceo
   server: 66.90.116.144
   port: 443
   udp: true
   type: hysteria2
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 22 - aceo
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 18 - aceo
+  server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
+  port: 21542
+  udp: true
+  type: hysteria2
+  password: 8fe9540a-0820-43b6-a35f-6ba6e6435cf4
+  sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 19 - aceo
   server: 163.128.99.186
   port: 443
   udp: true
@@ -206,13 +172,51 @@ proxies:
     short-id: 52cec7b7cc6880ad
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 23 - aceo
-  server: 68.183.227.45
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 20 - aceo
+  server: 149.88.23.207
+  port: 18000
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 21 - aceo
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇸🇬 新加坡 (Singapore) 22 - aceo
+  server: 163.128.98.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 23 - aceo
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 24 - aceo
   server: 140.245.113.33
   port: 443
@@ -225,47 +229,8 @@ proxies:
     public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 25 - aceo
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 26 - aceo
-  server: 149.88.106.72
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 27 - aceo
-  server: 138.2.73.238
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: 138.2.73.238
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 28 - aceo
-  server: 149.88.107.51
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 29 - aceo
+- name: 🇸🇬 新加坡 (Singapore) 25 - aceo
   server: sin1.nihaoschool.space
   port: 443
   udp: true
@@ -273,16 +238,47 @@ proxies:
   password: 0456b119-77f5-4262-9220-a4ce928de66a
   sni: sin1.nihaoschool.space
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 30 - aceo
-  server: 170.114.52.2
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 26 - aceo
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 27 - aceo
+  server: support.zoom.us
+  port: 80
   udp: true
   type: vless
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 28 - aceo
+  server: 104.17.3.81
+  port: 80
+  udp: true
+  type: vless
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 🇸🇬 新加坡 (Singapore) 29 - aceo
+  server: 141.193.213.21
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
   servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
@@ -322,7 +318,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 27 - aceo
   - 🇸🇬 新加坡 (Singapore) 28 - aceo
   - 🇸🇬 新加坡 (Singapore) 29 - aceo
-  - 🇸🇬 新加坡 (Singapore) 30 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -357,6 +352,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 27 - aceo
   - 🇸🇬 新加坡 (Singapore) 28 - aceo
   - 🇸🇬 新加坡 (Singapore) 29 - aceo
-  - 🇸🇬 新加坡 (Singapore) 30 - aceo
 rules:
 - MATCH,PROXIES

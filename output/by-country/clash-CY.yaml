@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 - aceo
-  server: leviko-nl2736.shopingggg.ir
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
+  server: 132.243.242.115
   port: 9543
   udp: true
   type: vless
@@ -16,18 +16,18 @@ proxies:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
 rules:
 - MATCH,PROXIES

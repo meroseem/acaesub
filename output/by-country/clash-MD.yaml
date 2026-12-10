@@ -5,14 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
-  server: 194.180.174.129
-  port: 8477
-  udp: true
-  type: hysteria2
-  password: ref633dCCNY_fb78e1c4:fb78e1c4-4d3d-4750-b73a-3c125511e1c8
-  sni: svoboda17.bystriynet.online
-  skip-cert-verify: true
-- name: 🇲🇩 摩尔多瓦 (Moldova) 02 - aceo
   server: 89.35.14.41
   port: 443
   udp: true
@@ -21,6 +13,7 @@ proxies:
   tls: true
   servername: feeds-k8uw.sagereef.org
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -30,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
-  - 🇲🇩 摩尔多瓦 (Moldova) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇲🇩 摩尔多瓦 (Moldova) 01 - aceo
-  - 🇲🇩 摩尔多瓦 (Moldova) 02 - aceo
 rules:
 - MATCH,PROXIES

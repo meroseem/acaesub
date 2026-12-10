@@ -25,9 +25,32 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - aceo",
-      "server": "leviko-de0840.shopingggg.ir",
+      "server": "132.243.223.7",
+      "server_port": 443,
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - aceo",
+      "server": "45.145.56.45",
       "server_port": 443,
       "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
@@ -36,11 +59,7 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        ]
       },
       "transport": {
         "type": "grpc"
@@ -52,7 +71,8 @@
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - aceo",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - aceo"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - aceo",
+        "🇸🇨 塞舌尔 (Seychelles) 03 - aceo"
       ]
     },
     {
@@ -60,7 +80,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - aceo",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - aceo"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - aceo",
+        "🇸🇨 塞舌尔 (Seychelles) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

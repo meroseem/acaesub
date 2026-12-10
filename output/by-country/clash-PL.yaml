@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
   server: 217.30.10.44
-  port: 9006
+  port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
+  password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 02 - aceo
   server: 217.30.10.44
   port: 9041
@@ -19,27 +19,19 @@ proxies:
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
 - name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 04 - aceo
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
-  sni: static.24ip.me
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 05 - aceo
   server: 45.92.143.22
   port: 443
   udp: true
@@ -51,6 +43,14 @@ proxies:
     short-id: 1463e3da6fb051f8
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  sni: static.24ip.me
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

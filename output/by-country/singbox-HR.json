@@ -6,12 +6,28 @@
     {
       "type": "vless",
       "tag": "🇭🇷 克罗地亚 (Croatia) 01 - aceo",
-      "server": "shop-2pbd.sagereef.org",
+      "server": "45.95.169.35",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "shop-2pbd.sagereef.org",
+        "server_name": "pages-q2dd.sagereef.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 02 - aceo",
+      "server": "45.95.169.31",
+      "server_port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloud-3ijg.sagereef.org",
         "insecure": false,
         "alpn": [
           "h2"
@@ -28,37 +44,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇷 克罗地亚 (Croatia) 02 - aceo",
-      "server": "45.95.169.35",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 03 - aceo",
+      "server": "shop-2pbd.sagereef.org",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "pages-q2dd.sagereef.org",
+        "server_name": "shop-2pbd.sagereef.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇷 克罗地亚 (Croatia) 03 - aceo",
-      "server": "45.95.169.31",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloud-3ijg.sagereef.org",
-        "insecure": false
       },
       "transport": {
         "type": "grpc",
