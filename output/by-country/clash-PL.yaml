@@ -5,56 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 04 - aceo
-  server: 84.75.64.244
+- name: 🇵🇱 波兰 (Poland) 02 - aceo
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  tls: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-    short-id: 3931b14844ada3ca
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 - aceo
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   flow: xtls-rprx-vision
   tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 - aceo
+- name: 🇵🇱 波兰 (Poland) 03 - aceo
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
+  sni: static.24ip.me
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 04 - aceo
   server: 195.206.235.114
   port: 443
   udp: true
@@ -69,27 +53,36 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 07 - aceo
-  server: 150.251.113.34
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
+  server: 217.11.164.195
   port: 443
   udp: true
   type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  flow: xtls-rprx-vision
+  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
   tls: true
   reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 08 - aceo
-  server: 151.115.101.142
-  port: 443
+    public-key: rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0
+    short-id: fc88b09e96dd89ad
+  servername: 8cb1f8g.pl5.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: b5211231c2f7
+- name: 🇵🇱 波兰 (Poland) 06 - aceo
+  server: 103.112.70.144
+  port: 32812
   udp: true
-  type: trojan
-  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
-  sni: static.24ip.me
-  skip-cert-verify: false
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  reality-opts:
+    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+    short-id: d43a51d6b0196f97
+  servername: pl2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9d0812dacc59
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,8 +94,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - aceo
   - 🇵🇱 波兰 (Poland) 05 - aceo
   - 🇵🇱 波兰 (Poland) 06 - aceo
-  - 🇵🇱 波兰 (Poland) 07 - aceo
-  - 🇵🇱 波兰 (Poland) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,7 +105,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - aceo
   - 🇵🇱 波兰 (Poland) 05 - aceo
   - 🇵🇱 波兰 (Poland) 06 - aceo
-  - 🇵🇱 波兰 (Poland) 07 - aceo
-  - 🇵🇱 波兰 (Poland) 08 - aceo
 rules:
 - MATCH,PROXIES

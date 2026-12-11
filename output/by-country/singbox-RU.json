@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - aceo",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - aceo",
       "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
@@ -34,14 +46,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - aceo"
+        "🇷🇺 俄罗斯 (Russia) 01 - aceo",
+        "🇷🇺 俄罗斯 (Russia) 02 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - aceo"
+        "🇷🇺 俄罗斯 (Russia) 01 - aceo",
+        "🇷🇺 俄罗斯 (Russia) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
