@@ -6,48 +6,31 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - aceo",
-      "server": "45.141.148.251",
-      "server_port": 2083,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "server": "144.31.130.96",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
+        "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "insta-52d8d9b3"
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - aceo",
-      "server": "45.141.148.251",
-      "server_port": 2087,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/yt-28aa510a",
-        "headers": {
-          "Host": "45.141.148.251"
-        }
-      }
+      "server": "45.92.219.110",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     },
     {
       "type": "selector",

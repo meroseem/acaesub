@@ -4,24 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇭 BH 01 - aceo
-  server: 16.192.160.83
-  port: 21655
+- name: 🇻🇳 越南 (Vietnam) 01 - aceo
+  server: 150.95.109.109
+  port: 2086
   udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇭 BH 01 - aceo
+  - 🇻🇳 越南 (Vietnam) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇭 BH 01 - aceo
+  - 🇻🇳 越南 (Vietnam) 01 - aceo
 rules:
 - MATCH,PROXIES

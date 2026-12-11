@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇭 BH 01 - aceo",
-      "server": "16.192.160.83",
-      "server_port": 21655,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "type": "vmess",
+      "tag": "🇨🇱 智利 (Chile) 01 - aceo",
+      "server": "170.239.86.176",
+      "server_port": 40708,
+      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki"
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇭 BH 01 - aceo"
+        "🇨🇱 智利 (Chile) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇭 BH 01 - aceo"
+        "🇨🇱 智利 (Chile) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
