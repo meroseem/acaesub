@@ -5,22 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo",
-      "server": "89.35.14.41",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - aceo",
+      "server": "79.182.72.146",
       "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "feeds-k8uw.sagereef.org",
-        "insecure": false,
+        "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
       }
     },
     {
@@ -28,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - aceo"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

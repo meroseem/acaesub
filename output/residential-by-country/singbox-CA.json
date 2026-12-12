@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 01 - aceo",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+      "type": "trojan",
+      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo",
+      "server": "f01.fzvip1.com",
+      "server_port": 27300,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 罗马尼亚 (Romania) 01 - aceo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 罗马尼亚 (Romania) 01 - aceo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

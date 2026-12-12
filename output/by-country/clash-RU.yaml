@@ -5,6 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  server: 222.167.237.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  server: nd2.efv.me
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b6611f8-dab3-4c06-957e-3a40527ae3e3
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -12,21 +37,58 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
-  server: 185.178.208.167
+- name: 🇷🇺 俄罗斯 (Russia) 04 - aceo
+  server: 45.151.30.250
   port: 443
   udp: true
   type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
+  flow: xtls-rprx-vision
   tls: true
-  servername: bioton-trade.ru
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - aceo
+  server: 95.174.92.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 06 - aceo
+  server: 168.113.140.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  tls: true
+  servername: cdn.juk.su
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 07 - aceo
+  server: vkmos.juk.su
+  port: 443
+  udp: true
+  type: vless
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  tls: true
+  servername: cdn.juk.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -34,6 +96,11 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 03 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 05 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 06 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +108,10 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 03 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 05 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 06 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 07 - aceo
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,88 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - aceo
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
+  server: f01.fzvip1.com
+  port: 27100
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 04 (家宽) - aceo
+  server: f01.fzvip1.com
+  port: 27300
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇵🇭 菲律宾 (Philippines) 05 (家宽) - aceo
+  server: f01.fzvip1.com
+  port: 27305
+  udp: true
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - aceo
+  server: 79.182.72.146
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
+  - 🇨🇦 加拿大 (Canada) 04 (家宽) - aceo
+  - 🇵🇭 菲律宾 (Philippines) 05 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - aceo
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo
+  - 🇨🇦 加拿大 (Canada) 04 (家宽) - aceo
+  - 🇵🇭 菲律宾 (Philippines) 05 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - aceo
+rules:
+- MATCH,PROXIES
