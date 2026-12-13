@@ -5,33 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - aceo
-  server: 151.241.19.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - aceo
   server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - aceo
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - aceo
-  server: 144.31.130.140
+  server: 31.58.212.10
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
-    short-id: eda3fdbedf69a6a3
-  servername: ae1.nfnpx.online
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
   client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04 - aceo
+  server: 217.60.132.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 05 - aceo
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -42,17 +55,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 05 - aceo
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select

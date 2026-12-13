@@ -29,18 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 - aceo
-  server: 67.159.17.117
-  port: 443
-  udp: true
-  type: vless
-  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
-  servername: at01.importmsk.org
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,7 +37,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - aceo
   - 🇦🇹 奥地利 (Austria) 02 - aceo
   - 🇦🇹 奥地利 (Austria) 03 - aceo
-  - 🇦🇹 奥地利 (Austria) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,6 +45,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - aceo
   - 🇦🇹 奥地利 (Austria) 02 - aceo
   - 🇦🇹 奥地利 (Austria) 03 - aceo
-  - 🇦🇹 奥地利 (Austria) 04 - aceo
 rules:
 - MATCH,PROXIES
