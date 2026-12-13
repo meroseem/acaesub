@@ -4,28 +4,63 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01 - aceo",
-      "server": "217.30.10.44",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "server": "80.47.13.96",
+      "server_port": 443,
+      "uuid": "13e7cd2e-bffd-417e-a517-f843520ee675",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl01.importmsk.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ",
+          "short_id": ""
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 02 - aceo",
-      "server": "217.30.10.44",
-      "server_port": 9041,
-      "method": "aes-256-cfb",
-      "password": "U6qnYRhfyDmn8sgn"
+      "server": "45.194.66.177",
+      "server_port": 443,
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03 - aceo",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
+      "server": "80.47.13.48",
+      "server_port": 443,
+      "uuid": "13e7cd2e-bffd-417e-a517-f843520ee675",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl01.importmsk.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ",
+          "short_id": ""
+        }
+      }
     },
     {
       "type": "vless",
@@ -39,7 +74,7 @@
         "server_name": "www.nvidia.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "randomized"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -51,37 +86,33 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 05 - aceo",
-      "server": "45.194.66.177",
+      "server": "144.31.4.91",
       "server_port": 443,
-      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "31tawwo0.virtual-network.lol",
-        "insecure": false
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇵🇱 波兰 (Poland) 06 - aceo",
-      "server": "151.115.101.137",
-      "server_port": 443,
-      "password": "bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "151.115.101.137",
-        "insecure": true
+        "server_name": "pl2.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+          "short_id": "c47eebaddf019503"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 - aceo",
-      "server": "144.31.171.20",
+      "tag": "🇵🇱 波兰 (Poland) 06 - aceo",
+      "server": "152.234.239.150",
       "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "uuid": "37f72dc8-0cac-4cab-a820-9c911d0011f7",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
+        "server_name": "fenjournal.novacelestia.live",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -89,7 +120,8 @@
         }
       },
       "transport": {
-        "type": "grpc"
+        "type": "grpc",
+        "service_name": "glush.pl.wifi.v1"
       }
     },
     {
@@ -102,8 +134,7 @@
         "🇵🇱 波兰 (Poland) 03 - aceo",
         "🇵🇱 波兰 (Poland) 04 - aceo",
         "🇵🇱 波兰 (Poland) 05 - aceo",
-        "🇵🇱 波兰 (Poland) 06 - aceo",
-        "🇵🇱 波兰 (Poland) 07 - aceo"
+        "🇵🇱 波兰 (Poland) 06 - aceo"
       ]
     },
     {
@@ -115,8 +146,7 @@
         "🇵🇱 波兰 (Poland) 03 - aceo",
         "🇵🇱 波兰 (Poland) 04 - aceo",
         "🇵🇱 波兰 (Poland) 05 - aceo",
-        "🇵🇱 波兰 (Poland) 06 - aceo",
-        "🇵🇱 波兰 (Poland) 07 - aceo"
+        "🇵🇱 波兰 (Poland) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

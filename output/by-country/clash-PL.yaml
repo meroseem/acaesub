@@ -5,26 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
-  server: 217.30.10.44
-  port: 9042
+  server: 80.47.13.96
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  type: vless
+  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: pl01.importmsk.org
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: 217.30.10.44
-  port: 9041
+  server: 45.194.66.177
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 217.30.10.44
-  port: 9062
+  server: 80.47.13.48
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  type: vless
+  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
+  servername: pl01.importmsk.org
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 04 - aceo
   server: 45.198.0.190
   port: 2224
@@ -37,38 +51,33 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: randomized
+  client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 05 - aceo
-  server: 45.194.66.177
+  server: 144.31.4.91
   port: 443
   udp: true
   type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: pl2.nfnpx.online
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 06 - aceo
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
-  sni: 151.115.101.137
-  skip-cert-verify: true
-- name: 🇵🇱 波兰 (Poland) 07 - aceo
-  server: 144.31.171.20
+  server: 152.234.239.150
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
   tls: true
-  servername: pl2.omgcloud.ru
+  servername: fenjournal.novacelestia.live
   skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: ''
+    grpc-service-name: glush.pl.wifi.v1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,7 +89,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - aceo
   - 🇵🇱 波兰 (Poland) 05 - aceo
   - 🇵🇱 波兰 (Poland) 06 - aceo
-  - 🇵🇱 波兰 (Poland) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,6 +100,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - aceo
   - 🇵🇱 波兰 (Poland) 05 - aceo
   - 🇵🇱 波兰 (Poland) 06 - aceo
-  - 🇵🇱 波兰 (Poland) 07 - aceo
 rules:
 - MATCH,PROXIES

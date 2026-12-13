@@ -5,22 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo",
-      "server": "154.9.247.40",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01 - aceo",
+      "server": "s-gertea.daily-basket.net",
       "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "uuid": "06af36e3-0d6e-48f0-b450-d1b08171f93f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "s-gertea.daily-basket.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo"
+        "🇷🇴 罗马尼亚 (Romania) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo"
+        "🇷🇴 罗马尼亚 (Romania) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

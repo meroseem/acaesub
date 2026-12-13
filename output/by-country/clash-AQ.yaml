@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
-  server: 154.9.247.40
+- name: 🇦🇶 AQ 01 - aceo
+  server: 2.27.26.148
   port: 443
   udp: true
   type: vless
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  uuid: c46844ba-1ee9-4592-8a40-dd220390f597
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  servername: www.cloudflare.com
+    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
+    short-id: 90f9d05bf95cb335
+  servername: aq-1.global-cdn.org
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
+  - 🇦🇶 AQ 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
+  - 🇦🇶 AQ 01 - aceo
 rules:
 - MATCH,PROXIES

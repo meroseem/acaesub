@@ -4,30 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo",
-      "server": "f01.fzvip1.com",
-      "server_port": 27300,
-      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
+      "type": "vless",
+      "tag": "🇻🇳 越南 (Vietnam) 01 - aceo",
+      "server": "150.95.109.109",
+      "server_port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
