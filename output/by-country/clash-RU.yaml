@@ -1,0 +1,44 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  server: 80.66.79.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+rules:
+- MATCH,PROXIES

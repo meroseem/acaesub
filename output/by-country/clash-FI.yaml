@@ -5,31 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - aceo
-  server: h59o62bt0uo.country-101.de-nfast.com
-  port: 443
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: vless
-  uuid: f43e68bd-d1ac-4c06-9b6f-dd1fb881a061
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw
-    short-id: '50'
-  servername: fi2.olonhotablegame.ru
-  client-fingerprint: qq
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 02 - aceo
-  server: 77.83.247.149
+  server: 178.214.125.6
   port: 443
   udp: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+  servername: 7k2mx9qvwp.mail.ru
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - aceo
+  server: 83.141.93.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: c763540b-7d25-4490-b01a-47893514ff58
+  tls: true
+  reality-opts:
+    public-key: Kd-CdSxYQm2p-0p_tF_lkXN07vafGfvg0OpbKEG9QUk
+    short-id: 9c644068d147f1ac
+  servername: assets.sosun4ik.top
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-matryoshka-rufi2
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
+  - 🇫🇮 芬兰 (Finland) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
+  - 🇫🇮 芬兰 (Finland) 03 - aceo
 rules:
 - MATCH,PROXIES

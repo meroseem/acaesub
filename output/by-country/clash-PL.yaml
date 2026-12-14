@@ -6,37 +6,38 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
   server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
+- name: 🇵🇱 波兰 (Poland) 02 - aceo
   server: 217.30.10.44
-  port: 9042
+  port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 03 - aceo
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 04 - aceo
-  server: 91.196.161.76
-  port: 443
+  server: 177.3.252.240
+  port: 8443
   udp: true
   type: vless
-  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  uuid: 5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
+    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
+    short-id: a1ab5a56bccba12e
+  servername: hub.zadonat.net
+  client-fingerprint: safari
 - name: 🇵🇱 波兰 (Poland) 05 - aceo
   server: 45.198.0.190
   port: 2224
@@ -49,26 +50,31 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 - aceo
-  server: 45.198.0.190
-  port: 8446
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8
-    short-id: a1b2c3d4e5f646
-  servername: www.nvidia.com
   client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 07 - aceo
-  server: 144.31.171.12
+- name: 🇵🇱 波兰 (Poland) 06 - aceo
+  server: 177.3.252.155
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rn.q1t.fun
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 07 - aceo
+  server: 151.115.101.142
+  port: 443
+  udp: true
+  type: trojan
+  password: GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1
+  sni: 151.115.101.142
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 08 - aceo
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
@@ -76,18 +82,33 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 08 - aceo
-  server: 45.92.143.22
+- name: 🇵🇱 波兰 (Poland) 09 - aceo
+  server: 109.66.98.204
   port: 443
   udp: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 66a442a6-7ad5-4152-a946-310728902292
   tls: true
   reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  servername: 95e489t.pl17.hopnode.icu
+    public-key: cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA
+    short-id: 9c698194d4fe48f4
+  servername: e82d71t.pl10.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 10 - aceo
+  server: 103.112.70.144
+  port: 32812
+  udp: true
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  reality-opts:
+    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+    short-id: d43a51d6b0196f97
+  servername: pl2.jetstoreapp.ru
   client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9d0812dacc59
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,6 +122,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - aceo
   - 🇵🇱 波兰 (Poland) 07 - aceo
   - 🇵🇱 波兰 (Poland) 08 - aceo
+  - 🇵🇱 波兰 (Poland) 09 - aceo
+  - 🇵🇱 波兰 (Poland) 10 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,5 +137,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - aceo
   - 🇵🇱 波兰 (Poland) 07 - aceo
   - 🇵🇱 波兰 (Poland) 08 - aceo
+  - 🇵🇱 波兰 (Poland) 09 - aceo
+  - 🇵🇱 波兰 (Poland) 10 - aceo
 rules:
 - MATCH,PROXIES

@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - aceo",
-      "server": "5.188.181.201",
-      "server_port": 9020,
-      "method": "aes-256-cfb",
-      "password": "BNmAXXxAHYpTRdzu"
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
     },
     {
       "type": "vless",
@@ -32,21 +32,12 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - aceo",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01 - aceo",
-        "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo"
+        "🇪🇸 西班牙 (Spain) 02 - aceo"
       ]
     },
     {
@@ -54,8 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01 - aceo",
-        "🇪🇸 西班牙 (Spain) 02 - aceo",
-        "🇪🇸 西班牙 (Spain) 03 - aceo"
+        "🇪🇸 西班牙 (Spain) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

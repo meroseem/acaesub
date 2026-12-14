@@ -11,14 +11,14 @@ proxies:
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 02 - aceo
-  server: inviting-serval.otter826.click
+  server: glad-mallard.otter826.click
   port: 443
   udp: true
   type: trojan
   password: UX82473651
-  sni: inviting-serval.otter826.click
+  sni: glad-mallard.otter826.click
   skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 03 - aceo
   server: 159.13.55.48
@@ -30,14 +30,6 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: b42d90fa667942aebc734d60
-- name: 🇦🇺 澳大利亚 (Australia) 04 - aceo
-  server: glad-mallard.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: glad-mallard.otter826.click
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +38,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - aceo
   - 🇦🇺 澳大利亚 (Australia) 02 - aceo
   - 🇦🇺 澳大利亚 (Australia) 03 - aceo
-  - 🇦🇺 澳大利亚 (Australia) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +46,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - aceo
   - 🇦🇺 澳大利亚 (Australia) 02 - aceo
   - 🇦🇺 澳大利亚 (Australia) 03 - aceo
-  - 🇦🇺 澳大利亚 (Australia) 04 - aceo
 rules:
 - MATCH,PROXIES
