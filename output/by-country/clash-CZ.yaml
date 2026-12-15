@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - aceo
+  server: 144.31.174.8
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 9500bd08-1f96-44ec-b03b-bc6861b6dcb0
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - aceo
   server: 103.200.28.8
   port: 25812
   udp: true
@@ -19,12 +32,12 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 02 - aceo
-  server: 103.112.70.144
+- name: 🇨🇿 捷克 (Czech) 03 - aceo
+  server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -41,6 +54,7 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - aceo
   - 🇨🇿 捷克 (Czech) 02 - aceo
+  - 🇨🇿 捷克 (Czech) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +62,6 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - aceo
   - 🇨🇿 捷克 (Czech) 02 - aceo
+  - 🇨🇿 捷克 (Czech) 03 - aceo
 rules:
 - MATCH,PROXIES

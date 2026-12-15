@@ -5,34 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - aceo
-  server: 3.38.108.70
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 02 - aceo
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 03 - aceo
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 04 - aceo
   server: 129.154.61.196
   port: 800
   udp: true
@@ -40,31 +12,15 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 05 - aceo
-  server: 132.226.226.189
-  port: 50160
+- name: 🇰🇷 韩国 (South Korea) 02 - aceo
+  server: 146.56.112.110
+  port: 8888
   udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - aceo
-  server: 152.69.231.175
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 152.69.231.175
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - aceo
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: whatsapp.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - aceo
+  type: vmess
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 03 - aceo
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -73,18 +29,42 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 (South Korea) 09 - aceo
-  server: 43.155.208.90
+- name: 🇰🇷 韩国 (South Korea) 04 - aceo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05 - aceo
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 06 - aceo
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152-67-200-82.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 07 - aceo
+  server: 203.227.191.97
   port: 443
   udp: true
   type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -98,8 +78,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - aceo
   - 🇰🇷 韩国 (South Korea) 06 - aceo
   - 🇰🇷 韩国 (South Korea) 07 - aceo
-  - 🇰🇷 韩国 (South Korea) 08 - aceo
-  - 🇰🇷 韩国 (South Korea) 09 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -112,7 +90,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - aceo
   - 🇰🇷 韩国 (South Korea) 06 - aceo
   - 🇰🇷 韩国 (South Korea) 07 - aceo
-  - 🇰🇷 韩国 (South Korea) 08 - aceo
-  - 🇰🇷 韩国 (South Korea) 09 - aceo
 rules:
 - MATCH,PROXIES
