@@ -5,20 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - aceo
-  server: 144.31.174.8
-  port: 2083
+  server: 152.233.16.130
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 (Czech) 02 - aceo
+  server: cz-next.mediastvor.cc
+  port: 443
   udp: true
   type: vless
-  uuid: 9500bd08-1f96-44ec-b03b-bc6861b6dcb0
+  uuid: dc45b818-f610-40d2-8705-b719e37e0913
   tls: true
-  servername: onecloudstream.com
+  servername: api.vltavapath.top
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇨🇿 捷克 (Czech) 02 - aceo
-  server: 103.200.28.8
+  network: grpc
+  grpc-opts:
+    grpc-service-name: r7Kp4mN9tQ2v
+- name: 🇨🇿 捷克 (Czech) 03 - aceo
+  server: leviko-cz5462.shopingggg.ir
   port: 25812
   udp: true
   type: vless
@@ -32,12 +39,12 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 03 - aceo
+- name: 🇨🇿 捷克 (Czech) 04 - aceo
   server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -55,6 +62,7 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - aceo
   - 🇨🇿 捷克 (Czech) 02 - aceo
   - 🇨🇿 捷克 (Czech) 03 - aceo
+  - 🇨🇿 捷克 (Czech) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,5 +71,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - aceo
   - 🇨🇿 捷克 (Czech) 02 - aceo
   - 🇨🇿 捷克 (Czech) 03 - aceo
+  - 🇨🇿 捷克 (Czech) 04 - aceo
 rules:
 - MATCH,PROXIES
