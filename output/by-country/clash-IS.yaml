@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇩 孟加拉 (Bangladesh) 01 - aceo
-  server: 158.173.247.66
+- name: 🇮🇸 冰岛 (Iceland) 01 - aceo
+  server: 45.133.192.254
   port: 19999
   udp: true
   type: ss
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - aceo
+  - 🇮🇸 冰岛 (Iceland) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - aceo
+  - 🇮🇸 冰岛 (Iceland) 01 - aceo
 rules:
 - MATCH,PROXIES

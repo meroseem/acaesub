@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - aceo
+  server: 47.81.145.184
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 02 - aceo
   server: 152.233.3.33
   port: 19999
   udp: true
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 - aceo
+  - 🇲🇾 马来西亚 (Malaysia) 02 - aceo
 rules:
 - MATCH,PROXIES
