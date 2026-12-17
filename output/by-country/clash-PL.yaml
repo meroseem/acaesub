@@ -5,30 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: 178.95.224.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
   server: 178.95.224.6
   port: 11371
   udp: true
@@ -39,7 +15,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04 - aceo
+- name: 🇵🇱 波兰 (Poland) 02 - aceo
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 03 - aceo
   server: 178.95.224.7
   port: 52014
   udp: true
@@ -51,21 +39,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 (Poland) 05 - aceo
-  server: 31.59.159.25
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 04 - aceo
+  server: 0dbe20t.pl9.pellwick.top
   port: 443
   udp: true
   type: vless
-  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
-  flow: xtls-rprx-vision
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   tls: true
   reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 (Poland) 06 - aceo
+    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
+    short-id: a0b179dd8354b7b2
+  servername: 0dbe20t.pl9.pellwick.top
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
   server: 150.251.113.34
   port: 443
   udp: true
@@ -77,6 +64,17 @@ proxies:
     public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 06 - aceo
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES

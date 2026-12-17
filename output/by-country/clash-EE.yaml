@@ -18,6 +18,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
+  server: 144.31.172.12
+  port: 24443
+  udp: true
+  type: vless
+  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+  servername: cdn.onecloudstream.com
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
   server: 2.27.243.120
   port: 443
   udp: true
@@ -39,6 +52,7 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - aceo
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +60,6 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - aceo
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - aceo
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - aceo
 rules:
 - MATCH,PROXIES

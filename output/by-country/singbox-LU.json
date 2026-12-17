@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - aceo",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - aceo",
       "server": "158.173.198.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -25,16 +38,24 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - aceo",
-      "server": "158.173.198.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - aceo",
+      "server": "fi-pool-rw.hpdata.click",
+      "server_port": 443,
+      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "wargaming.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc",
+          "short_id": "c28fef206ef396db"
+        }
       }
     },
     {
@@ -43,7 +64,8 @@
       "outbounds": [
         "auto",
         "🇱🇺 卢森堡 (Luxembourg) 01 - aceo",
-        "🇱🇺 卢森堡 (Luxembourg) 02 - aceo"
+        "🇱🇺 卢森堡 (Luxembourg) 02 - aceo",
+        "🇱🇺 卢森堡 (Luxembourg) 03 - aceo"
       ]
     },
     {
@@ -51,7 +73,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇺 卢森堡 (Luxembourg) 01 - aceo",
-        "🇱🇺 卢森堡 (Luxembourg) 02 - aceo"
+        "🇱🇺 卢森堡 (Luxembourg) 02 - aceo",
+        "🇱🇺 卢森堡 (Luxembourg) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
