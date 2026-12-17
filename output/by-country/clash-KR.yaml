@@ -5,13 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - aceo
+  server: 52.78.232.143
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 02 - aceo
+  server: 43.203.214.65
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03 - aceo
   server: 141.164.34.105
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 02 - aceo
+- name: 🇰🇷 韩国 (South Korea) 04 - aceo
   server: 141.164.34.105
   port: 1270
   udp: true
@@ -22,7 +36,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 03 - aceo
+- name: 🇰🇷 韩国 (South Korea) 05 - aceo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 06 - aceo
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -31,44 +53,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 (South Korea) 04 - aceo
-  server: 203.227.191.97
-  port: 443
-  udp: true
-  type: vless
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 05 - aceo
-  server: 129.154.61.196
-  port: 800
-  udp: true
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 06 - aceo
-  server: 132.226.226.189
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189%2ckr
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 07 - aceo
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: google.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - aceo
   server: 141.164.34.105
   port: 8443
   udp: true
@@ -81,6 +66,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 08 - aceo
+  server: 203.227.191.97
+  port: 443
+  udp: true
+  type: vless
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

@@ -4,29 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 - aceo
-  server: f776ae32.al4.hopnode.icu
-  port: 443
+- name: 🇬🇷 希腊 (Greece) 01 - aceo
+  server: 82.47.179.25
+  port: 52014
   udp: true
   type: vless
-  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
-    short-id: dc05dd1014774457
-  servername: f776ae32.al4.hopnode.icu
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇬🇷 希腊 (Greece) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇬🇷 希腊 (Greece) 01 - aceo
 rules:
 - MATCH,PROXIES

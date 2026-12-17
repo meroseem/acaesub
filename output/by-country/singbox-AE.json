@@ -12,8 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - aceo",
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - aceo",
       "server": "31.58.212.10",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
@@ -34,27 +42,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - aceo",
-      "server": "31.58.212.162",
-      "server_port": 443,
-      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "eng.milas.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
-          "short_id": "4fa44664f6a566d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04 - aceo",
       "server": "217.60.132.11",
       "server_port": 443,
@@ -65,7 +52,7 @@
         "server_name": "fra.milas.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -96,12 +83,32 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - aceo",
-      "server": "151.241.19.29",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - aceo",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
     },
     {
       "type": "selector",
@@ -113,7 +120,8 @@
         "🇦🇪 阿联酋 (UAE) 03 - aceo",
         "🇦🇪 阿联酋 (UAE) 04 - aceo",
         "🇦🇪 阿联酋 (UAE) 05 - aceo",
-        "🇦🇪 阿联酋 (UAE) 06 - aceo"
+        "🇦🇪 阿联酋 (UAE) 06 - aceo",
+        "🇦🇪 阿联酋 (UAE) 07 - aceo"
       ]
     },
     {
@@ -125,7 +133,8 @@
         "🇦🇪 阿联酋 (UAE) 03 - aceo",
         "🇦🇪 阿联酋 (UAE) 04 - aceo",
         "🇦🇪 阿联酋 (UAE) 05 - aceo",
-        "🇦🇪 阿联酋 (UAE) 06 - aceo"
+        "🇦🇪 阿联酋 (UAE) 06 - aceo",
+        "🇦🇪 阿联酋 (UAE) 07 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
