@@ -27,17 +27,6 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 - aceo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   network: ws
   ws-opts:
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - aceo
   - 🇹🇭 泰国 (Thailand) 02 - aceo
   - 🇹🇭 泰国 (Thailand) 03 - aceo
-  - 🇹🇭 泰国 (Thailand) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 - aceo
   - 🇹🇭 泰国 (Thailand) 02 - aceo
   - 🇹🇭 泰国 (Thailand) 03 - aceo
-  - 🇹🇭 泰国 (Thailand) 04 - aceo
 rules:
 - MATCH,PROXIES
