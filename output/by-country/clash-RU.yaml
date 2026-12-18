@@ -17,17 +17,34 @@ proxies:
     short-id: a0965d38b04e
   servername: www.netlify.com
   client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  server: 82.24.145.129
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY
+    short-id: 88c86fe6c5ac2b31
+  servername: ffde8dg.es21.yarrowly.pics
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f281e9617e16
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 02 - aceo
 rules:
 - MATCH,PROXIES

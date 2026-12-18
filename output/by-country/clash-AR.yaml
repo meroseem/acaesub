@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇴 哥伦比亚 (Colombia) 01 - aceo
-  server: 78.105.114.18
+- name: 🇦🇷 阿根廷 (Argentina) 01 - aceo
+  server: 149.22.83.129
   port: 19999
   udp: true
   type: ss
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇴 哥伦比亚 (Colombia) 01 - aceo
+  - 🇦🇷 阿根廷 (Argentina) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇴 哥伦比亚 (Colombia) 01 - aceo
+  - 🇦🇷 阿根廷 (Argentina) 01 - aceo
 rules:
 - MATCH,PROXIES
