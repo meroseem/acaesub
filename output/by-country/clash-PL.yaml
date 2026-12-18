@@ -12,18 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 02 - aceo
-  server: 144.31.171.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -34,7 +22,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 03 - aceo
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 04 - aceo
+  server: 82.24.154.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
   server: 178.95.224.6
   port: 11371
   udp: true
@@ -54,6 +68,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
+  - 🇵🇱 波兰 (Poland) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,5 +78,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
+  - 🇵🇱 波兰 (Poland) 05 - aceo
 rules:
 - MATCH,PROXIES

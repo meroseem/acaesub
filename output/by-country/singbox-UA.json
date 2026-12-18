@@ -20,12 +20,34 @@
       "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
+      "type": "vless",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - aceo",
+      "server": "178.94.237.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇺🇦 乌克兰 (Ukraine) 01 - aceo",
-        "🇺🇦 乌克兰 (Ukraine) 02 - aceo"
+        "🇺🇦 乌克兰 (Ukraine) 02 - aceo",
+        "🇺🇦 乌克兰 (Ukraine) 03 - aceo"
       ]
     },
     {
@@ -33,7 +55,8 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇦 乌克兰 (Ukraine) 01 - aceo",
-        "🇺🇦 乌克兰 (Ukraine) 02 - aceo"
+        "🇺🇦 乌克兰 (Ukraine) 02 - aceo",
+        "🇺🇦 乌克兰 (Ukraine) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -18,6 +18,19 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - aceo
+  server: 178.94.237.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇺🇦 乌克兰 (Ukraine) 01 - aceo
   - 🇺🇦 乌克兰 (Ukraine) 02 - aceo
+  - 🇺🇦 乌克兰 (Ukraine) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇺🇦 乌克兰 (Ukraine) 01 - aceo
   - 🇺🇦 乌克兰 (Ukraine) 02 - aceo
+  - 🇺🇦 乌克兰 (Ukraine) 03 - aceo
 rules:
 - MATCH,PROXIES
