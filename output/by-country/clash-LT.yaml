@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - aceo
-  server: 87.86.208.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -28,18 +17,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - aceo
-  server: 45.15.179.54
-  port: 443
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+  server: 87.86.208.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
 rules:
 - MATCH,PROXIES

@@ -5,19 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - aceo
+  server: 65.109.182.74
+  port: 8585
+  udp: true
+  type: vless
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+- name: 🇫🇮 芬兰 (Finland) 02 - aceo
   server: 107.149.35.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 02 - aceo
-  server: 65.109.182.74
-  port: 8585
-  udp: true
-  type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 03 - aceo
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 04 - aceo
   server: 45.15.165.61
   port: 443
   udp: true
@@ -30,32 +37,8 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - aceo
-  server: 107.149.35.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇫🇮 芬兰 (Finland) 05 - aceo
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - aceo
-  server: 82.24.154.90
+  server: 82.24.154.98
   port: 443
   udp: true
   type: vless
@@ -66,45 +49,32 @@ proxies:
     short-id: af4f3fb56565d3cd
   servername: c53d64t.fi17.mirabelt.icu
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 06 - aceo
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 07 - aceo
-  server: 109.66.98.89
-  port: 443
+  server: 89.22.224.146
+  port: 43788
   udp: true
   type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
   tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 08 - aceo
-  server: 82.24.154.46
-  port: 25346
-  udp: true
-  type: vless
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
-    short-id: f4b172a5760c2a5a
-  servername: cdn-fi.floweb.club
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 09 - aceo
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,8 +87,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - aceo
   - 🇫🇮 芬兰 (Finland) 06 - aceo
   - 🇫🇮 芬兰 (Finland) 07 - aceo
-  - 🇫🇮 芬兰 (Finland) 08 - aceo
-  - 🇫🇮 芬兰 (Finland) 09 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -131,7 +99,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - aceo
   - 🇫🇮 芬兰 (Finland) 06 - aceo
   - 🇫🇮 芬兰 (Finland) 07 - aceo
-  - 🇫🇮 芬兰 (Finland) 08 - aceo
-  - 🇫🇮 芬兰 (Finland) 09 - aceo
 rules:
 - MATCH,PROXIES
