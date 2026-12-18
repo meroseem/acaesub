@@ -39,18 +39,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
-  server: 82.24.154.98
-  port: 443
-  udp: true
-  type: vless
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
-  tls: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,7 +47,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 02 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 03 - aceo
-  - 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,6 +55,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 02 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 03 - aceo
-  - 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
 rules:
 - MATCH,PROXIES
