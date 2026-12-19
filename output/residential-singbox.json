@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo",
-      "server": "pqhinet.lajichang.xyz",
-      "server_port": 2053,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽) - aceo",
+      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -25,7 +13,7 @@
     },
     {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -40,18 +28,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
