@@ -20,12 +20,39 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - aceo",
+      "server": "18.66.102.11",
+      "server_port": 443,
+      "uuid": "33bee56c-5708-417d-8f4a-2c132601a033",
+      "tls": {
+        "enabled": true,
+        "server_name": "d1qgbph83a8fw2.cloudfront.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "d1qgbph83a8fw2.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇪 阿联酋 (UAE) 01 - aceo",
-        "🇦🇪 阿联酋 (UAE) 02 - aceo"
+        "🇦🇪 阿联酋 (UAE) 02 - aceo",
+        "🇦🇪 阿联酋 (UAE) 03 - aceo"
       ]
     },
     {
@@ -33,7 +60,8 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01 - aceo",
-        "🇦🇪 阿联酋 (UAE) 02 - aceo"
+        "🇦🇪 阿联酋 (UAE) 02 - aceo",
+        "🇦🇪 阿联酋 (UAE) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

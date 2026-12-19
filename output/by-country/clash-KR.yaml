@@ -48,25 +48,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 06 - aceo
-  server: 141.164.34.105
-  port: 1270
+  server: 203.227.191.97
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇰🇷 韩国 (South Korea) 07 - aceo
-  server: 132.226.226.189
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189,kr,kr,kr
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - aceo
   server: 158.247.225.206
   port: 1270
   udp: true
@@ -77,6 +71,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 08 - aceo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 09 - aceo
   server: 141.164.54.56
   port: 11371
@@ -108,8 +110,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 161.118.136.62
 proxy-groups:
 - name: PROXIES
   type: select
