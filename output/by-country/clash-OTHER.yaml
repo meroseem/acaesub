@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🌐 其他地区 (Other) 01 - aceo
+  server: nl2-cf.manicoder.ir
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
+  tls: true
+  servername: nl2-cf.manicoder.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /qqBV1VN6xIWqXkG0XXU4h
+    headers:
+      Host: nl2-cf.manicoder.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🌐 其他地区 (Other) 01 - aceo
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌐 其他地区 (Other) 01 - aceo
+rules:
+- MATCH,PROXIES
