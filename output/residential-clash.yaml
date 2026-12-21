@@ -11,17 +11,26 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - aceo
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - aceo
 rules:
 - MATCH,PROXIES

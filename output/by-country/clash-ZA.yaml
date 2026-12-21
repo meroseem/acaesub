@@ -29,17 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 04 - aceo
-  server: 217.217.207.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +37,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - aceo
   - 🇿🇦 南非 (South Africa) 02 - aceo
   - 🇿🇦 南非 (South Africa) 03 - aceo
-  - 🇿🇦 南非 (South Africa) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,6 +45,5 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - aceo
   - 🇿🇦 南非 (South Africa) 02 - aceo
   - 🇿🇦 南非 (South Africa) 03 - aceo
-  - 🇿🇦 南非 (South Africa) 04 - aceo
 rules:
 - MATCH,PROXIES
