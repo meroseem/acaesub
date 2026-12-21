@@ -22,6 +22,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
+  server: 195.123.227.30
+  port: 4443
+  udp: true
+  type: vless
+  uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
+    short-id: c12684306c7cd4ec
+  servername: www.chatgpt.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
+  server: 82.22.99.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +53,8 @@ proxy-groups:
   - AUTO
   - 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +62,7 @@ proxy-groups:
   proxies:
   - 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
 rules:
 - MATCH,PROXIES
