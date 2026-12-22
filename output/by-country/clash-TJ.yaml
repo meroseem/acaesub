@@ -39,28 +39,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 04 - aceo
-  server: 186.241.190.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇯 TJ 05 - aceo
-  server: 186.241.190.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,8 +47,6 @@ proxy-groups:
   - 🇹🇯 TJ 01 - aceo
   - 🇹🇯 TJ 02 - aceo
   - 🇹🇯 TJ 03 - aceo
-  - 🇹🇯 TJ 04 - aceo
-  - 🇹🇯 TJ 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,7 +55,5 @@ proxy-groups:
   - 🇹🇯 TJ 01 - aceo
   - 🇹🇯 TJ 02 - aceo
   - 🇹🇯 TJ 03 - aceo
-  - 🇹🇯 TJ 04 - aceo
-  - 🇹🇯 TJ 05 - aceo
 rules:
 - MATCH,PROXIES
