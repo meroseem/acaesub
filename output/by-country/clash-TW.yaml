@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - aceo
-  server: 136.176.200.9
+  server: 136.176.200.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - aceo
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   udp: true
   type: ss
@@ -30,17 +30,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - aceo
-  server: 136.176.200.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - aceo
   server: 136.176.200.15
   port: 11371
   udp: true
@@ -51,7 +40,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - aceo
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - aceo
   server: 136.176.200.17
   port: 1270
   udp: true
@@ -62,27 +51,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  server: 136.176.200.7
-  port: 52014
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - aceo
+  server: 136.176.200.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - aceo
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
-  skip-cert-verify: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,8 +73,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 05 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 06 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -107,7 +84,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 05 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 06 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - aceo
 rules:
 - MATCH,PROXIES
