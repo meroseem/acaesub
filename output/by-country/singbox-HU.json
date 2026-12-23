@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,18 +25,33 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇺 匈牙利 (Hungary) 02 - aceo",
+      "server": "87.229.35.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 匈牙利 (Hungary) 01 - aceo"
+        "🇭🇺 匈牙利 (Hungary) 01 - aceo",
+        "🇭🇺 匈牙利 (Hungary) 02 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 匈牙利 (Hungary) 01 - aceo"
+        "🇭🇺 匈牙利 (Hungary) 01 - aceo",
+        "🇭🇺 匈牙利 (Hungary) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
