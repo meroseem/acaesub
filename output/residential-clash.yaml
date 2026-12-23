@@ -19,6 +19,19 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 03 (家宽) - aceo
+  server: 216.144.233.50
+  port: 23103
+  udp: true
+  type: vless
+  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
+    short-id: 68fe8b46be07cec2
+  servername: www.bing.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -26,6 +39,7 @@ proxy-groups:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
+  - 🇯🇵 日本 (Japan) 03 (家宽) - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -33,5 +47,6 @@ proxy-groups:
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
+  - 🇯🇵 日本 (Japan) 03 (家宽) - aceo
 rules:
 - MATCH,PROXIES

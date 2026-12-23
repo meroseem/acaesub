@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01 - aceo",
-      "server": "103.14.27.77",
+      "server": "103.14.27.185",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,10 +14,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 02 - aceo",
-      "server": "103.14.27.185",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇧🇷 巴西 (Brazil) 03 - aceo",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "3d450416-477c-4bbe-b161-8c21da04b9e4",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
@@ -25,7 +37,8 @@
       "outbounds": [
         "auto",
         "🇧🇷 巴西 (Brazil) 01 - aceo",
-        "🇧🇷 巴西 (Brazil) 02 - aceo"
+        "🇧🇷 巴西 (Brazil) 02 - aceo",
+        "🇧🇷 巴西 (Brazil) 03 - aceo"
       ]
     },
     {
@@ -33,7 +46,8 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇷 巴西 (Brazil) 01 - aceo",
-        "🇧🇷 巴西 (Brazil) 02 - aceo"
+        "🇧🇷 巴西 (Brazil) 02 - aceo",
+        "🇧🇷 巴西 (Brazil) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
