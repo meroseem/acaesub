@@ -12,17 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - aceo
-  server: 149.34.243.244
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
   server: 99.80.253.204
   port: 443
   udp: true
@@ -35,6 +24,43 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  server: aws13-e282.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - aceo
+  server: aws5-0a94.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 09bd1111-3003-4570-aae3-4f1f09921bd4
+  tls: true
+  servername: aws5-0a94.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=azlzwffsssgzk7gc2my9jaqb3vptaisnbitftlakqk5lr0kdfzsf6u8dn9p9wsoh
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,6 +69,8 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 02 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 03 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,5 +79,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 02 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 03 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 05 - aceo
 rules:
 - MATCH,PROXIES

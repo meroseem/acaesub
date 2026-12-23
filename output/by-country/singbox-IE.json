@@ -12,21 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
-      "server": "149.34.243.244",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
       "server": "99.80.253.204",
       "server_port": 443,
       "uuid": "8fc5c745-cc94-42f1-b162-9e8c58701ec7",
@@ -48,13 +35,74 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
+      "server": "151.245.149.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
+      "server": "aws13-e282.ir-learn.com",
+      "server_port": 443,
+      "uuid": "80e679e1-36ba-4f0d-a0b6-6f14674e18ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws13-e282.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 05 - aceo",
+      "server": "aws5-0a94.ir-learn.com",
+      "server_port": 443,
+      "uuid": "09bd1111-3003-4570-aae3-4f1f09921bd4",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws5-0a94.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=azlzwffsssgzk7gc2my9jaqb3vptaisnbitftlakqk5lr0kdfzsf6u8dn9p9wsoh"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇪 爱尔兰 (Ireland) 01 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
-        "🇮🇪 爱尔兰 (Ireland) 03 - aceo"
+        "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 05 - aceo"
       ]
     },
     {
@@ -63,7 +111,9 @@
       "outbounds": [
         "🇮🇪 爱尔兰 (Ireland) 01 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
-        "🇮🇪 爱尔兰 (Ireland) 03 - aceo"
+        "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
