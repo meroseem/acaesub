@@ -5,31 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - aceo
-  server: 178.95.224.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇱 波兰 (Poland) 02 - aceo
   server: 84.20.4.84
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 178.95.224.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04 - aceo
+- name: 🇵🇱 波兰 (Poland) 02 - aceo
   server: 144.31.5.74
   port: 443
   udp: true
@@ -41,7 +23,20 @@ proxies:
     public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
   servername: gmb2.khinikadze.com
   client-fingerprint: qq
-- name: 🇵🇱 波兰 (Poland) 05 - aceo
+- name: 🇵🇱 波兰 (Poland) 03 - aceo
+  server: daa92e0e9a3f276b529e6a07.excloud.fun
+  port: 25012
+  udp: true
+  type: vless
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  tls: true
+  servername: daa92e0e9a3f276b529e6a07.excloud.fun
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇵🇱 波兰 (Poland) 04 - aceo
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -58,7 +53,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
-  - 🇵🇱 波兰 (Poland) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,6 +62,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
-  - 🇵🇱 波兰 (Poland) 05 - aceo
 rules:
 - MATCH,PROXIES

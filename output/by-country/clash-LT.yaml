@@ -15,17 +15,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+  server: app.streamru19.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru19.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
 rules:
 - MATCH,PROXIES

@@ -4,38 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇭 菲律宾 (Philippines) 01 - aceo",
-      "server": "217.119.143.18",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "217.119.143.20",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇵🇭 菲律宾 (Philippines) 02 - aceo",
-      "server": "217.119.143.10",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "217.119.143.11",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -72,6 +54,40 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇵🇭 菲律宾 (Philippines) 05 - aceo",
+      "server": "217.119.143.18",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 (Philippines) 06 - aceo",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,7 +95,9 @@
         "🇵🇭 菲律宾 (Philippines) 01 - aceo",
         "🇵🇭 菲律宾 (Philippines) 02 - aceo",
         "🇵🇭 菲律宾 (Philippines) 03 - aceo",
-        "🇵🇭 菲律宾 (Philippines) 04 - aceo"
+        "🇵🇭 菲律宾 (Philippines) 04 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 05 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 06 - aceo"
       ]
     },
     {
@@ -89,7 +107,9 @@
         "🇵🇭 菲律宾 (Philippines) 01 - aceo",
         "🇵🇭 菲律宾 (Philippines) 02 - aceo",
         "🇵🇭 菲律宾 (Philippines) 03 - aceo",
-        "🇵🇭 菲律宾 (Philippines) 04 - aceo"
+        "🇵🇭 菲律宾 (Philippines) 04 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 05 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

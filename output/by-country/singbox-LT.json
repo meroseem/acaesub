@@ -17,18 +17,37 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - aceo",
+      "server": "app.streamru19.net",
+      "server_port": 443,
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru19.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01 - aceo"
+        "🇱🇹 立陶宛 (Lithuania) 01 - aceo",
+        "🇱🇹 立陶宛 (Lithuania) 02 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01 - aceo"
+        "🇱🇹 立陶宛 (Lithuania) 01 - aceo",
+        "🇱🇹 立陶宛 (Lithuania) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
