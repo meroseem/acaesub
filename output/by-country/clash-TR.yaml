@@ -12,17 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 02 - aceo
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 03 - aceo
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -33,6 +22,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 03 - aceo
+  server: TR.SwagVip.sbs
+  port: 11652
+  udp: true
+  type: vmess
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 proxy-groups:
 - name: PROXIES
   type: select

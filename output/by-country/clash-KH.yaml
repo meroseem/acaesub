@@ -12,12 +12,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇭 柬埔寨 (Cambodia) 02 - aceo
-  server: 164.37.216.18
-  port: 19999
+  server: 164.37.216.16
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇰🇭 柬埔寨 (Cambodia) 03 - aceo
   server: 164.37.216.7
   port: 52014
@@ -32,19 +38,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
-  server: 164.37.216.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇭 柬埔寨 (Cambodia) 05 - aceo
   server: 164.37.216.17
   port: 1270
   udp: true
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 02 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 03 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
-  - 🇰🇭 柬埔寨 (Cambodia) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,6 +66,5 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 02 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 03 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
-  - 🇰🇭 柬埔寨 (Cambodia) 05 - aceo
 rules:
 - MATCH,PROXIES

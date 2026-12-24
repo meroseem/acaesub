@@ -32,28 +32,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇲🇩 摩尔多瓦 (Moldova) 04 - aceo
-  server: 158.173.196.70
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 05 - aceo
-  server: 158.173.196.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - aceo
   server: 158.173.196.79
   port: 11371
   udp: true
@@ -64,6 +42,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 05 - aceo
+  server: 158.173.196.70
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - aceo
+  server: 194.102.105.69
+  port: 443
+  udp: true
+  type: vless
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+  servername: md01.importmsk.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
