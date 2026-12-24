@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇰 丹麦 (Denmark) 01 - aceo
-  server: 31.77.118.6
-  port: 11371
+  server: 149.88.109.2
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,8 +16,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇰 丹麦 (Denmark) 02 - aceo
-  server: 149.88.109.2
-  port: 1270
+  server: 31.77.118.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -39,17 +39,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ''
-- name: 🇩🇰 丹麦 (Denmark) 04 - aceo
-  server: 31.77.118.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,7 +47,6 @@ proxy-groups:
   - 🇩🇰 丹麦 (Denmark) 01 - aceo
   - 🇩🇰 丹麦 (Denmark) 02 - aceo
   - 🇩🇰 丹麦 (Denmark) 03 - aceo
-  - 🇩🇰 丹麦 (Denmark) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,6 +55,5 @@ proxy-groups:
   - 🇩🇰 丹麦 (Denmark) 01 - aceo
   - 🇩🇰 丹麦 (Denmark) 02 - aceo
   - 🇩🇰 丹麦 (Denmark) 03 - aceo
-  - 🇩🇰 丹麦 (Denmark) 04 - aceo
 rules:
 - MATCH,PROXIES
