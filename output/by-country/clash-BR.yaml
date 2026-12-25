@@ -5,22 +5,111 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - aceo
-  server: 103.14.27.77
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 02 - aceo
   server: 103.14.27.185
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 02 - aceo
+  server: 103.14.27.239
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 03 - aceo
+  server: 151.244.213.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 04 - aceo
+  server: 151.244.213.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 05 - aceo
+  server: 103.14.27.77
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 06 - aceo
+  server: 151.244.213.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 07 - aceo
+  server: 151.244.213.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 (Brazil) 08 - aceo
+  server: 151.244.213.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 (Brazil) 09 - aceo
   server: 103.14.27.207
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 10 - aceo
+  server: 151.244.213.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 11 - aceo
+  server: 151.244.213.52
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 巴西 (Brazil) 12 - aceo
+  server: 151.244.213.51
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,6 +126,15 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 01 - aceo
   - 🇧🇷 巴西 (Brazil) 02 - aceo
   - 🇧🇷 巴西 (Brazil) 03 - aceo
+  - 🇧🇷 巴西 (Brazil) 04 - aceo
+  - 🇧🇷 巴西 (Brazil) 05 - aceo
+  - 🇧🇷 巴西 (Brazil) 06 - aceo
+  - 🇧🇷 巴西 (Brazil) 07 - aceo
+  - 🇧🇷 巴西 (Brazil) 08 - aceo
+  - 🇧🇷 巴西 (Brazil) 09 - aceo
+  - 🇧🇷 巴西 (Brazil) 10 - aceo
+  - 🇧🇷 巴西 (Brazil) 11 - aceo
+  - 🇧🇷 巴西 (Brazil) 12 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +143,14 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 01 - aceo
   - 🇧🇷 巴西 (Brazil) 02 - aceo
   - 🇧🇷 巴西 (Brazil) 03 - aceo
+  - 🇧🇷 巴西 (Brazil) 04 - aceo
+  - 🇧🇷 巴西 (Brazil) 05 - aceo
+  - 🇧🇷 巴西 (Brazil) 06 - aceo
+  - 🇧🇷 巴西 (Brazil) 07 - aceo
+  - 🇧🇷 巴西 (Brazil) 08 - aceo
+  - 🇧🇷 巴西 (Brazil) 09 - aceo
+  - 🇧🇷 巴西 (Brazil) 10 - aceo
+  - 🇧🇷 巴西 (Brazil) 11 - aceo
+  - 🇧🇷 巴西 (Brazil) 12 - aceo
 rules:
 - MATCH,PROXIES

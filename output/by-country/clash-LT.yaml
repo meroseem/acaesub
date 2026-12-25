@@ -5,29 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - aceo
-  server: 93.115.24.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE
-  servername: lt.caminoso.com
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  server: 84.32.214.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  flow: xtls-rprx-vision
-  tls: true
-  servername: app.streamru19.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - aceo
   server: 84.32.215.40
   port: 443
   udp: true
@@ -40,7 +17,18 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: ltnew.aether-runet.top
   client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - aceo
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
+  server: 84.32.214.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru19.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - aceo
   server: 84.32.215.27
   port: 443
   udp: true
@@ -61,7 +49,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,6 +57,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 04 - aceo
 rules:
 - MATCH,PROXIES
