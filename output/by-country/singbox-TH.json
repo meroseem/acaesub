@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 01 - aceo",
+      "server": "82.110.49.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 02 - aceo",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -26,19 +39,6 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02 - aceo",
-      "server": "82.110.49.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 03 - aceo",
       "server": "82.110.49.15",
       "server_port": 11371,
@@ -51,15 +51,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 04 - aceo",
-      "server": "8.213.195.38",
-      "server_port": 31674,
-      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/111"
+      "server": "82.110.49.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -91,6 +100,20 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - aceo",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+      "transport": {
+        "type": "ws",
+        "path": "/ggf",
+        "headers": {
+          "Host": "dz1wsoabehhmc.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -100,7 +123,8 @@
         "🇹🇭 泰国 (Thailand) 03 - aceo",
         "🇹🇭 泰国 (Thailand) 04 - aceo",
         "🇹🇭 泰国 (Thailand) 05 - aceo",
-        "🇹🇭 泰国 (Thailand) 06 - aceo"
+        "🇹🇭 泰国 (Thailand) 06 - aceo",
+        "🇹🇭 泰国 (Thailand) 07 - aceo"
       ]
     },
     {
@@ -112,7 +136,8 @@
         "🇹🇭 泰国 (Thailand) 03 - aceo",
         "🇹🇭 泰国 (Thailand) 04 - aceo",
         "🇹🇭 泰国 (Thailand) 05 - aceo",
-        "🇹🇭 泰国 (Thailand) 06 - aceo"
+        "🇹🇭 泰国 (Thailand) 06 - aceo",
+        "🇹🇭 泰国 (Thailand) 07 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

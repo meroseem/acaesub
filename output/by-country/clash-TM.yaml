@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - aceo
-  server: 212.60.154.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇲 TM 02 - aceo
-  server: 212.60.154.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇲 TM 03 - aceo
   server: 212.60.154.15
   port: 11371
   udp: true
@@ -33,7 +15,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 04 - aceo
+- name: 🇹🇲 TM 02 - aceo
   server: 212.60.154.8
   port: 1270
   udp: true
@@ -44,9 +26,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 05 - aceo
-  server: 212.60.154.17
-  port: 1270
+- name: 🇹🇲 TM 03 - aceo
+  server: 212.60.154.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -63,8 +45,6 @@ proxy-groups:
   - 🇹🇲 TM 01 - aceo
   - 🇹🇲 TM 02 - aceo
   - 🇹🇲 TM 03 - aceo
-  - 🇹🇲 TM 04 - aceo
-  - 🇹🇲 TM 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,7 +53,5 @@ proxy-groups:
   - 🇹🇲 TM 01 - aceo
   - 🇹🇲 TM 02 - aceo
   - 🇹🇲 TM 03 - aceo
-  - 🇹🇲 TM 04 - aceo
-  - 🇹🇲 TM 05 - aceo
 rules:
 - MATCH,PROXIES
