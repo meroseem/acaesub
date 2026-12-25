@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - aceo
+  server: 82.110.49.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 02 - aceo
   server: 82.110.49.16
   port: 52014
   udp: true
@@ -17,40 +28,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 02 - aceo
-  server: 82.110.49.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - aceo
-  server: 82.110.49.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 04 - aceo
-  server: aisplay.ais.co.th
-  port: 80
+  server: 82.110.49.7
+  port: 52014
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05 - aceo
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇭 泰国 (Thailand) 04 - aceo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -62,7 +53,29 @@ proxies:
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇹🇭 泰国 (Thailand) 05 - aceo
+  server: 82.110.49.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 06 - aceo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 07 - aceo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -73,7 +86,7 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - aceo
+- name: 🇹🇭 泰国 (Thailand) 08 - aceo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -96,6 +109,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 05 - aceo
   - 🇹🇭 泰国 (Thailand) 06 - aceo
   - 🇹🇭 泰国 (Thailand) 07 - aceo
+  - 🇹🇭 泰国 (Thailand) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +122,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 05 - aceo
   - 🇹🇭 泰国 (Thailand) 06 - aceo
   - 🇹🇭 泰国 (Thailand) 07 - aceo
+  - 🇹🇭 泰国 (Thailand) 08 - aceo
 rules:
 - MATCH,PROXIES

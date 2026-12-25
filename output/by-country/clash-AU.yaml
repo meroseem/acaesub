@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - aceo
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 02 - aceo
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   udp: true
   type: ss
@@ -30,17 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04 - aceo
-  server: 159.13.55.48
-  port: 20000
-  udp: true
-  type: hysteria2
-  password: b42d90fa667942aebc734d60
-  sni: hy2-au2.whuiy.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-- name: 🇦🇺 澳大利亚 (Australia) 05 - aceo
-  server: xx.jimobenpao.com
+  server: www.shopify.com
   port: 443
   udp: true
   type: vless
@@ -52,6 +42,29 @@ proxies:
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇦🇺 澳大利亚 (Australia) 05 - aceo
+  server: 158.173.18.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 06 - aceo
+  server: 159.13.55.48
+  port: 20000
+  udp: true
+  type: hysteria2
+  password: b42d90fa667942aebc734d60
+  sni: hy2-au2.whuiy.xyz
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,6 +75,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 03 - aceo
   - 🇦🇺 澳大利亚 (Australia) 04 - aceo
   - 🇦🇺 澳大利亚 (Australia) 05 - aceo
+  - 🇦🇺 澳大利亚 (Australia) 06 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,5 +86,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 03 - aceo
   - 🇦🇺 澳大利亚 (Australia) 04 - aceo
   - 🇦🇺 澳大利亚 (Australia) 05 - aceo
+  - 🇦🇺 澳大利亚 (Australia) 06 - aceo
 rules:
 - MATCH,PROXIES

@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - aceo",
+      "server": "87.86.208.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - aceo",
       "server": "84.32.215.40",
       "server_port": 443,
       "uuid": "7914b0c4-dbef-437c-8034-13f45ea204ea",
@@ -25,51 +38,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - aceo",
-      "server": "84.32.214.162",
-      "server_port": 443,
-      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "app.streamru19.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - aceo",
-      "server": "84.32.215.27",
-      "server_port": 443,
-      "uuid": "a5d47cbf-5cc7-4054-a4af-9db90eb080f1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lt.bvps.cloud",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ",
-          "short_id": "8cb4b6e9719e"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - aceo",
-        "🇱🇹 立陶宛 (Lithuania) 02 - aceo",
-        "🇱🇹 立陶宛 (Lithuania) 03 - aceo"
+        "🇱🇹 立陶宛 (Lithuania) 02 - aceo"
       ]
     },
     {
@@ -77,8 +51,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - aceo",
-        "🇱🇹 立陶宛 (Lithuania) 02 - aceo",
-        "🇱🇹 立陶宛 (Lithuania) 03 - aceo"
+        "🇱🇹 立陶宛 (Lithuania) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

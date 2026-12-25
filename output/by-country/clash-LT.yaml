@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - aceo
+  server: 87.86.208.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
   server: 84.32.215.40
   port: 443
   udp: true
@@ -17,30 +28,6 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: ltnew.aether-runet.top
   client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  server: 84.32.214.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  flow: xtls-rprx-vision
-  tls: true
-  servername: app.streamru19.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - aceo
-  server: 84.32.215.27
-  port: 443
-  udp: true
-  type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-    short-id: 8cb4b6e9719e
-  servername: lt.bvps.cloud
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - aceo
   - 🇱🇹 立陶宛 (Lithuania) 02 - aceo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - aceo
 rules:
 - MATCH,PROXIES

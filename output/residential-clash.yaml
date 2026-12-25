@@ -4,15 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - aceo
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -24,14 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - aceo
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - aceo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - aceo
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - aceo
 rules:
 - MATCH,PROXIES
