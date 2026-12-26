@@ -18,19 +18,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 - aceo
-  server: 82.110.49.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 03 - aceo
   server: 82.110.49.15
   port: 11371
   udp: true
@@ -41,7 +28,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 04 - aceo
+- name: 🇹🇭 泰国 (Thailand) 03 - aceo
   server: 82.110.49.17
   port: 1270
   udp: true
@@ -52,7 +39,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 05 - aceo
+- name: 🇹🇭 泰国 (Thailand) 04 - aceo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -64,7 +51,7 @@ proxies:
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇹🇭 泰国 (Thailand) 06 - aceo
+- name: 🇹🇭 泰国 (Thailand) 05 - aceo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -75,18 +62,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - aceo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - aceo
+- name: 🇹🇭 泰国 (Thailand) 06 - aceo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -108,8 +84,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - aceo
   - 🇹🇭 泰国 (Thailand) 05 - aceo
   - 🇹🇭 泰国 (Thailand) 06 - aceo
-  - 🇹🇭 泰国 (Thailand) 07 - aceo
-  - 🇹🇭 泰国 (Thailand) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,7 +95,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - aceo
   - 🇹🇭 泰国 (Thailand) 05 - aceo
   - 🇹🇭 泰国 (Thailand) 06 - aceo
-  - 🇹🇭 泰国 (Thailand) 07 - aceo
-  - 🇹🇭 泰国 (Thailand) 08 - aceo
 rules:
 - MATCH,PROXIES

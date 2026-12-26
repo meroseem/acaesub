@@ -1,0 +1,111 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - aceo",
+      "server": "82.22.99.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - aceo",
+      "server": "82.22.99.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - aceo",
+      "server": "82.22.99.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - aceo",
+      "server": "195.123.226.21",
+      "server_port": 443,
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - aceo",
+      "server": "187.54.4.240",
+      "server_port": 443,
+      "password": "8045f409-8bee-4719-9ca0-724d851628a3",
+      "tls": {
+        "enabled": true,
+        "server_name": "bg-hy2.static-s3.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇬 保加利亚 (Bulgaria) 01 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 02 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 03 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 04 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - aceo"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇬 保加利亚 (Bulgaria) 01 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 02 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 03 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 04 - aceo",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - aceo"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

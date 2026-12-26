@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 01 - aceo",
-      "server": "31.59.169.9",
-      "server_port": 8443,
-      "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo",
+      "server": "5.180.52.135",
+      "server_port": 443,
+      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de1.seliora.ru",
+        "server_name": "kz1.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8",
-          "short_id": "7f3a9c1e5b8d2460"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01 - aceo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01 - aceo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
