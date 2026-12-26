@@ -4,30 +4,23 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - aceo",
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
       }
     },
     {
@@ -43,8 +36,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - aceo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - aceo"
       ]
     },
@@ -52,8 +45,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - aceo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"

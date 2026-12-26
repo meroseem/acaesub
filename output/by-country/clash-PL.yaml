@@ -19,17 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 84.20.4.84
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04 - aceo
   server: 178.95.224.15
   port: 11371
   udp: true
@@ -40,6 +29,32 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 04 - aceo
+  server: 84.20.4.84
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
+  server: 188.132.174.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +64,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
+  - 🇵🇱 波兰 (Poland) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +74,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - aceo
   - 🇵🇱 波兰 (Poland) 03 - aceo
   - 🇵🇱 波兰 (Poland) 04 - aceo
+  - 🇵🇱 波兰 (Poland) 05 - aceo
 rules:
 - MATCH,PROXIES

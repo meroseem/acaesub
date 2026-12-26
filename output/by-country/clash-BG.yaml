@@ -50,14 +50,6 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
-  server: 187.54.4.240
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8045f409-8bee-4719-9ca0-724d851628a3
-  sni: bg-hy2.static-s3.org
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,7 +59,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
-  - 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,6 +68,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
-  - 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
 rules:
 - MATCH,PROXIES
