@@ -30,51 +30,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 04 - aceo
-  server: 77.83.247.149
-  port: 443
+  server: 84.22.150.39
+  port: 7443
   udp: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
   tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - aceo
-  server: 65.109.214.14
-  port: 3036
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
-- name: 🇫🇮 芬兰 (Finland) 06 - aceo
-  server: 107.149.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 07 - aceo
-  server: 82.41.162.246
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6ef0be70-f97a-449e-8172-3e7b81b65747
-  tls: true
-  reality-opts:
-    public-key: McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk
-    short-id: 0962c67e1369530c
-  servername: de09b2g.fi-p2.safetunn.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f2f5fad2c5c2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,9 +53,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - aceo
   - 🇫🇮 芬兰 (Finland) 03 - aceo
   - 🇫🇮 芬兰 (Finland) 04 - aceo
-  - 🇫🇮 芬兰 (Finland) 05 - aceo
-  - 🇫🇮 芬兰 (Finland) 06 - aceo
-  - 🇫🇮 芬兰 (Finland) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,8 +62,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - aceo
   - 🇫🇮 芬兰 (Finland) 03 - aceo
   - 🇫🇮 芬兰 (Finland) 04 - aceo
-  - 🇫🇮 芬兰 (Finland) 05 - aceo
-  - 🇫🇮 芬兰 (Finland) 06 - aceo
-  - 🇫🇮 芬兰 (Finland) 07 - aceo
 rules:
 - MATCH,PROXIES

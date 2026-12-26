@@ -4,12 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇦🇺 澳大利亚 (Australia) 01 - aceo",
-      "server": "158.173.18.209",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "104.18.155.229",
+      "server_port": 443,
+      "uuid": "42026ed0-7d74-4585-8e46-0fe6aa4d665a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.genflix.co.id.r3xxe.eu.cc",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/au-do",
+        "headers": {
+          "Host": "www.genflix.co.id.r3xxe.eu.cc"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -20,47 +35,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - aceo",
-      "server": "158.173.18.208",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - aceo",
-      "server": "www.shopify.com",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
+      "server": "158.173.18.209",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇦🇺 澳大利亚 (Australia) 05 - aceo",
+      "tag": "🇦🇺 澳大利亚 (Australia) 04 - aceo",
       "server": "158.173.18.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -72,19 +56,16 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 06 - aceo",
-      "server": "159.13.55.48",
-      "server_port": 20000,
-      "password": "b42d90fa667942aebc734d60",
+      "type": "vmess",
+      "tag": "🇦🇺 澳大利亚 (Australia) 05 - aceo",
+      "server": "158.173.18.208",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "hy2-au2.whuiy.xyz",
+        "server_name": "xmfhlpy.com",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "b42d90fa667942aebc734d60"
       }
     },
     {
@@ -96,8 +77,7 @@
         "🇦🇺 澳大利亚 (Australia) 02 - aceo",
         "🇦🇺 澳大利亚 (Australia) 03 - aceo",
         "🇦🇺 澳大利亚 (Australia) 04 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 05 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 06 - aceo"
+        "🇦🇺 澳大利亚 (Australia) 05 - aceo"
       ]
     },
     {
@@ -108,8 +88,7 @@
         "🇦🇺 澳大利亚 (Australia) 02 - aceo",
         "🇦🇺 澳大利亚 (Australia) 03 - aceo",
         "🇦🇺 澳大利亚 (Australia) 04 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 05 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 06 - aceo"
+        "🇦🇺 澳大利亚 (Australia) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

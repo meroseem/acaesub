@@ -18,17 +18,30 @@ proxies:
   network: ws
   ws-opts:
     path: /7788/secret
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo
+  server: 5.180.52.135
+  port: 443
+  udp: true
+  type: vless
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz1.yndx-game.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - aceo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo
 rules:
 - MATCH,PROXIES
