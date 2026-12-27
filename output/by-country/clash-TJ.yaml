@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - aceo
-  server: 186.241.190.17
+  server: 186.241.190.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇯 TJ 02 - aceo
+  server: 186.241.190.8
   port: 1270
   udp: true
   type: vmess
@@ -15,7 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 02 - aceo
+- name: 🇹🇯 TJ 03 - aceo
   server: 186.241.190.15
   port: 11371
   udp: true
@@ -26,7 +33,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 03 - aceo
+- name: 🇹🇯 TJ 04 - aceo
   server: 186.241.190.6
   port: 11371
   udp: true
@@ -37,8 +44,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 04 - aceo
-  server: 186.241.190.8
+- name: 🇹🇯 TJ 05 - aceo
+  server: 186.241.190.17
   port: 1270
   udp: true
   type: vmess
@@ -57,6 +64,7 @@ proxy-groups:
   - 🇹🇯 TJ 02 - aceo
   - 🇹🇯 TJ 03 - aceo
   - 🇹🇯 TJ 04 - aceo
+  - 🇹🇯 TJ 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +74,6 @@ proxy-groups:
   - 🇹🇯 TJ 02 - aceo
   - 🇹🇯 TJ 03 - aceo
   - 🇹🇯 TJ 04 - aceo
+  - 🇹🇯 TJ 05 - aceo
 rules:
 - MATCH,PROXIES

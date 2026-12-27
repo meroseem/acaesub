@@ -30,6 +30,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04 - aceo
+  server: 203.57.51.177
+  port: 8443
+  udp: true
+  type: vless
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇦🇺 澳大利亚 (Australia) 05 - aceo
   server: 159.13.55.48
   port: 20000
   udp: true
@@ -39,28 +48,20 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: b42d90fa667942aebc734d60
-- name: 🇦🇺 澳大利亚 (Australia) 05 - aceo
-  server: 158.173.18.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06 - aceo
-  server: 203.57.51.177
-  port: 8443
+  server: 172.64.145.58
+  port: 443
   udp: true
   type: vless
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 203.57.51.177
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select

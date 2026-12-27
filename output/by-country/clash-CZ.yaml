@@ -11,17 +11,42 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 (Czech) 02 - aceo
+  server: 91.146.124.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇿 捷克 (Czech) 03 - aceo
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  tls: true
+  servername: arubcheck2.footballfantasyforum.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇨🇿 捷克 (Czech) 02 - aceo
+  - 🇨🇿 捷克 (Czech) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - aceo
+  - 🇨🇿 捷克 (Czech) 02 - aceo
+  - 🇨🇿 捷克 (Czech) 03 - aceo
 rules:
 - MATCH,PROXIES
