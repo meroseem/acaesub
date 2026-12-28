@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - aceo
-  server: 87.229.48.15
+  server: 87.229.48.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇩 印尼 (Indonesia) 02 - aceo
+  server: 87.229.48.6
   port: 11371
   udp: true
   type: vmess
@@ -15,19 +22,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 02 - aceo
-  server: 87.229.48.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇮🇩 印尼 (Indonesia) 03 - aceo
   server: 87.229.48.8
   port: 1270
@@ -40,17 +34,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 04 - aceo
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - aceo
   server: 87.229.48.16
   port: 52014
   udp: true
@@ -62,7 +45,42 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 05 - aceo
+  server: 87.229.48.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 06 - aceo
+  server: 87.229.48.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 07 - aceo
+  server: 87.229.48.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +91,8 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 03 - aceo
   - 🇮🇩 印尼 (Indonesia) 04 - aceo
   - 🇮🇩 印尼 (Indonesia) 05 - aceo
+  - 🇮🇩 印尼 (Indonesia) 06 - aceo
+  - 🇮🇩 印尼 (Indonesia) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,5 +103,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 03 - aceo
   - 🇮🇩 印尼 (Indonesia) 04 - aceo
   - 🇮🇩 印尼 (Indonesia) 05 - aceo
+  - 🇮🇩 印尼 (Indonesia) 06 - aceo
+  - 🇮🇩 印尼 (Indonesia) 07 - aceo
 rules:
 - MATCH,PROXIES

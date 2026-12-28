@@ -12,18 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇭 柬埔寨 (Cambodia) 02 - aceo
-  server: 164.37.216.17
-  port: 1270
+  server: 164.37.216.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇭 柬埔寨 (Cambodia) 03 - aceo
-  server: 164.37.216.16
+  server: 164.37.216.7
   port: 52014
   udp: true
   type: vless
@@ -34,9 +30,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
-  server: 164.37.216.7
+  server: 164.37.216.16
   port: 52014
   udp: true
   type: vless
@@ -70,6 +66,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇰🇭 柬埔寨 (Cambodia) 07 - aceo
+  server: 164.37.216.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +88,7 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 05 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 06 - aceo
+  - 🇰🇭 柬埔寨 (Cambodia) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +100,6 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 04 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 05 - aceo
   - 🇰🇭 柬埔寨 (Cambodia) 06 - aceo
+  - 🇰🇭 柬埔寨 (Cambodia) 07 - aceo
 rules:
 - MATCH,PROXIES
