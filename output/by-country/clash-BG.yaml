@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - aceo
-  server: 82.22.99.8
-  port: 1270
+  server: 82.22.99.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,17 +16,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
-  server: 82.22.99.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
   server: 82.22.99.6
   port: 11371
   udp: true
@@ -37,9 +26,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
+  server: 82.22.99.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
-  server: 82.22.99.15
-  port: 11371
+  server: 195.123.226.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
+  server: 82.22.99.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57,6 +70,7 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +80,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 02 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 03 - aceo
   - 🇧🇬 保加利亚 (Bulgaria) 04 - aceo
+  - 🇧🇬 保加利亚 (Bulgaria) 05 - aceo
 rules:
 - MATCH,PROXIES
