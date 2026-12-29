@@ -19,7 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 84.20.4.84
+  server: 178.95.224.8
   port: 1270
   udp: true
   type: vmess
@@ -30,7 +30,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 04 - aceo
-  server: 178.95.224.15
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇵🇱 波兰 (Poland) 05 - aceo
+  server: 178.95.224.6
   port: 11371
   udp: true
   type: vmess
@@ -40,19 +53,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 05 - aceo
-  server: 150.251.113.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

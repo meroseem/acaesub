@@ -6,21 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 01 - aceo",
-      "server": "158.173.18.209",
+      "server": "158.173.18.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - aceo",
-      "server": "203.57.51.177",
-      "server_port": 8443,
-      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
+      "server": "158.173.18.209",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -36,22 +33,13 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - aceo",
-      "server": "158.173.18.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇺 澳大利亚 (Australia) 01 - aceo",
         "🇦🇺 澳大利亚 (Australia) 02 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 03 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 04 - aceo"
+        "🇦🇺 澳大利亚 (Australia) 03 - aceo"
       ]
     },
     {
@@ -60,8 +48,7 @@
       "outbounds": [
         "🇦🇺 澳大利亚 (Australia) 01 - aceo",
         "🇦🇺 澳大利亚 (Australia) 02 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 03 - aceo",
-        "🇦🇺 澳大利亚 (Australia) 04 - aceo"
+        "🇦🇺 澳大利亚 (Australia) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

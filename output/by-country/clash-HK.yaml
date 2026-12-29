@@ -5,27 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - aceo
-  server: 151.247.44.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - aceo
   server: 87.83.171.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - aceo
+  server: 151.247.44.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - aceo
+  server: 151.247.44.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - aceo
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - aceo
   server: 185.199.71.118
   port: 555
   udp: true
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - aceo
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - aceo
   server: 156.226.169.36
   port: 12753
   udp: true
@@ -38,53 +52,14 @@ proxies:
     path: /adfavvawd
     headers:
       Host: hk2.kkgezi.cloudns.be
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - aceo
-  server: 151.247.44.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - aceo
-  server: 87.83.171.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - aceo
-  server: 151.247.44.15
-  port: 11371
+  server: 160.236.111.82
+  port: 18881
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: cOfZJhrUmu+llrZ4wweX6g==
 - name: 🇭🇰 中国香港 (Hong Kong) 08 - aceo
-  server: 151.247.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - aceo
   server: 187.54.52.254
   port: 15670
   udp: true
@@ -97,21 +72,8 @@ proxies:
     short-id: d405e0cb146f67f2
   servername: www.lovelive-anime.jp
   client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - aceo
-  server: 181.215.18.22
-  port: 443
-  udp: true
-  type: vless
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
-    short-id: fac2b6838ebd77f9
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - aceo
-  server: 151.247.44.8
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - aceo
+  server: 87.83.171.8
   port: 1270
   udp: true
   type: vmess
@@ -121,7 +83,66 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - aceo
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - aceo
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 12 - aceo
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - aceo
+  server: 151.247.44.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - aceo
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - aceo
+  server: 151.247.44.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - aceo
   server: 103.238.227.211
   port: 21002
   udp: true
@@ -133,7 +154,7 @@ proxies:
     short-id: f0e6a8bb98db3efd
   servername: www.cloudflare.com
   client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - aceo
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - aceo
   server: 103.238.227.211
   port: 21003
   udp: true
@@ -163,6 +184,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 11 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 12 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 13 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 14 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 15 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 16 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 17 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -181,5 +206,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 11 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 12 - aceo
   - 🇭🇰 中国香港 (Hong Kong) 13 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 14 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 15 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 16 - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 17 - aceo
 rules:
 - MATCH,PROXIES

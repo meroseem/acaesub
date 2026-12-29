@@ -4,7 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
+- name: 🇯🇵 日本 (Japan) 01 (家宽) - aceo
+  server: 126.25.69.241
+  port: 2082
+  udp: true
+  type: vmess
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
   server: 103.225.22.54
   port: 56780
   udp: true
@@ -17,7 +28,7 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -25,34 +36,21 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 03 (家宽) - aceo
-  server: de2.lalibobi.online
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
-  - 🇩🇪 德国 (Germany) 03 (家宽) - aceo
+  - 🇯🇵 日本 (Japan) 01 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - aceo
-  - 🇩🇪 德国 (Germany) 03 (家宽) - aceo
+  - 🇯🇵 日本 (Japan) 01 (家宽) - aceo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo
 rules:
 - MATCH,PROXIES
