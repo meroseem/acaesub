@@ -5,53 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - aceo
-  server: 151.242.20.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 02 - aceo
-  server: 151.242.20.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 03 - aceo
-  server: 151.242.20.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 04 - aceo
-  server: 151.242.20.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 05 - aceo
-  server: 151.242.20.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 06 - aceo
   server: 151.242.20.34
   port: 52014
   udp: true
@@ -64,18 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇽 墨西哥 (Mexico) 07 - aceo
-  server: 151.242.20.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 08 - aceo
+- name: 🇲🇽 墨西哥 (Mexico) 02 - aceo
   server: 151.242.20.7
   port: 52014
   udp: true
@@ -88,6 +30,35 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇲🇽 墨西哥 (Mexico) 03 - aceo
+  server: 151.242.20.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 04 - aceo
+  server: 151.242.20.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 墨西哥 (Mexico) 05 - aceo
+  server: 151.242.20.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,9 +69,6 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 03 - aceo
   - 🇲🇽 墨西哥 (Mexico) 04 - aceo
   - 🇲🇽 墨西哥 (Mexico) 05 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 06 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 07 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -111,8 +79,5 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 03 - aceo
   - 🇲🇽 墨西哥 (Mexico) 04 - aceo
   - 🇲🇽 墨西哥 (Mexico) 05 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 06 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 07 - aceo
-  - 🇲🇽 墨西哥 (Mexico) 08 - aceo
 rules:
 - MATCH,PROXIES
