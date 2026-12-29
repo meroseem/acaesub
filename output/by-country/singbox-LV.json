@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - aceo",
-      "server": "87.82.206.6",
-      "server_port": 11371,
+      "server": "87.82.206.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -19,8 +19,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - aceo",
-      "server": "87.82.206.15",
-      "server_port": 11371,
+      "server": "87.82.206.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -30,24 +30,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - aceo",
-      "server": "195.123.208.230",
-      "server_port": 443,
-      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
-      "flow": "xtls-rprx-vision",
+      "server": "87.82.206.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
-          "short_id": "0487227ce0c90d69"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -72,6 +64,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - aceo",
+      "server": "195.123.208.230",
+      "server_port": 443,
+      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
+          "short_id": "0487227ce0c90d69"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,7 +92,8 @@
         "🇱🇻 拉脱维亚 (Latvia) 01 - aceo",
         "🇱🇻 拉脱维亚 (Latvia) 02 - aceo",
         "🇱🇻 拉脱维亚 (Latvia) 03 - aceo",
-        "🇱🇻 拉脱维亚 (Latvia) 04 - aceo"
+        "🇱🇻 拉脱维亚 (Latvia) 04 - aceo",
+        "🇱🇻 拉脱维亚 (Latvia) 05 - aceo"
       ]
     },
     {
@@ -89,7 +103,8 @@
         "🇱🇻 拉脱维亚 (Latvia) 01 - aceo",
         "🇱🇻 拉脱维亚 (Latvia) 02 - aceo",
         "🇱🇻 拉脱维亚 (Latvia) 03 - aceo",
-        "🇱🇻 拉脱维亚 (Latvia) 04 - aceo"
+        "🇱🇻 拉脱维亚 (Latvia) 04 - aceo",
+        "🇱🇻 拉脱维亚 (Latvia) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
