@@ -23,52 +23,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
-  server: 136.176.200.8
-  port: 1270
+  server: vpn-tw-002.fastervpn.world
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - aceo
-  server: 136.176.200.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - aceo
-  server: 136.176.200.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - aceo
-  server: 136.176.200.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - aceo
   server: 130.94.36.68
   port: 443
   udp: true
@@ -81,14 +43,6 @@ proxies:
     short-id: 5d8f27f6f68c50ed
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - aceo
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: whatsapp.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,10 +52,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 04 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 06 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -111,9 +61,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
   - 🇹🇼 中国台湾 (Taiwan) 04 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 06 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - aceo
 rules:
 - MATCH,PROXIES

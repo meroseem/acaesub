@@ -16,17 +16,6 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - aceo
-  server: 185.255.94.206
-  port: 64208
-  udp: true
-  type: vmess
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
-  alterId: 0
-  cipher: auto
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇹🇷 土耳其 (Turkey) 03 - aceo
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -44,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - aceo
   - 🇹🇷 土耳其 (Turkey) 02 - aceo
-  - 🇹🇷 土耳其 (Turkey) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - aceo
   - 🇹🇷 土耳其 (Turkey) 02 - aceo
-  - 🇹🇷 土耳其 (Turkey) 03 - aceo
 rules:
 - MATCH,PROXIES
