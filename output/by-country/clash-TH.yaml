@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 - aceo
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   udp: true
   type: vmess
@@ -53,6 +53,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - aceo
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
+- name: 🇹🇭 泰国 (Thailand) 06 - aceo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -63,8 +74,19 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇭 泰国 (Thailand) 06 - aceo
+  client-fingerprint: chrome
+- name: 🇹🇭 泰国 (Thailand) 07 - aceo
+  server: 82.110.49.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 08 - aceo
   server: 103.27.202.82
   port: 443
   udp: true
@@ -77,28 +99,6 @@ proxies:
     short-id: 4cb9141a44121f49
   servername: www.ubuntu.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 07 - aceo
-  server: 82.110.49.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 08 - aceo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

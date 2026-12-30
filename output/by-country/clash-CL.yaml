@@ -12,6 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇱 智利 (Chile) 02 - aceo
+  server: 130.94.104.132
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇨🇱 智利 (Chile) 03 - aceo
   server: 207.210.103.6
   port: 11371
   udp: true
@@ -29,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇨🇱 智利 (Chile) 01 - aceo
   - 🇨🇱 智利 (Chile) 02 - aceo
+  - 🇨🇱 智利 (Chile) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇨🇱 智利 (Chile) 01 - aceo
   - 🇨🇱 智利 (Chile) 02 - aceo
+  - 🇨🇱 智利 (Chile) 03 - aceo
 rules:
 - MATCH,PROXIES

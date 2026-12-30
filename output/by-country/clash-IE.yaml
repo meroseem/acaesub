@@ -12,19 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - aceo
-  server: 63.33.112.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
-  tls: true
-  servername: aws95-03d6.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
   server: 149.33.28.231
   port: 443
   udp: true
@@ -37,7 +24,31 @@ proxies:
     short-id: 6a6680c01e3f601a
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
+  server: 63.33.112.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  tls: true
+  servername: aws95-03d6.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - aceo
   server: 34.255.236.200
   port: 443
   udp: true
@@ -46,6 +57,7 @@ proxies:
   tls: true
   servername: aws23-5f99.ir-learn.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
@@ -60,6 +72,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 03 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,5 +82,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 03 - aceo
   - 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  - 🇮🇪 爱尔兰 (Ireland) 05 - aceo
 rules:
 - MATCH,PROXIES
