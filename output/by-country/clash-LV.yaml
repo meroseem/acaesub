@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - aceo
-  server: 87.82.206.17
+  server: 87.82.206.8
   port: 1270
   udp: true
   type: vmess
@@ -38,7 +38,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
-  server: 87.82.206.8
+  server: 87.82.206.17
   port: 1270
   udp: true
   type: vmess
@@ -49,19 +49,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - aceo
-  server: 195.123.213.218
+  server: 31.58.46.233
   port: 443
   udp: true
-  type: vless
-  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-    short-id: 3893b2c91ed5b2e3
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  type: trojan
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  sni: lv.bloody-vpn.fun
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - aceo
+  server: 31.76.104.19
+  port: 2083
+  udp: true
+  type: vless
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 - aceo
   server: 195.123.208.230
   port: 443
   udp: true
@@ -74,6 +85,19 @@ proxies:
     short-id: 0487227ce0c90d69
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 - aceo
+  server: 195.123.213.218
+  port: 443
+  udp: true
+  type: vless
+  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
+    short-id: 3893b2c91ed5b2e3
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,6 +109,8 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 05 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - aceo
+  - 🇱🇻 拉脱维亚 (Latvia) 07 - aceo
+  - 🇱🇻 拉脱维亚 (Latvia) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,5 +122,7 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 05 - aceo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - aceo
+  - 🇱🇻 拉脱维亚 (Latvia) 07 - aceo
+  - 🇱🇻 拉脱维亚 (Latvia) 08 - aceo
 rules:
 - MATCH,PROXIES

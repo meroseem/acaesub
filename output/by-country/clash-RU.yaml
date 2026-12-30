@@ -19,46 +19,20 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
-  server: 84.75.64.108
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
-    short-id: 44c5c40fa91e2b97
-  servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 04 - aceo
-  server: 91.215.42.128
+  server: 95.129.236.176
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.dobrotogether.fun
+  servername: cdn.playremote.stream
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 05 - aceo
-  server: starling.antiviruses.cc
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
-    short-id: 5483a67ef2a63f1a
-  servername: starling.antiviruses.cc
-  client-fingerprint: firefox
+      Host: cdn.playremote.stream
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,8 +41,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
   - 🇷🇺 俄罗斯 (Russia) 03 - aceo
-  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
-  - 🇷🇺 俄罗斯 (Russia) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,7 +49,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
   - 🇷🇺 俄罗斯 (Russia) 03 - aceo
-  - 🇷🇺 俄罗斯 (Russia) 04 - aceo
-  - 🇷🇺 俄罗斯 (Russia) 05 - aceo
 rules:
 - MATCH,PROXIES

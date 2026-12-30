@@ -16,8 +16,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 02 - aceo
-  server: 84.75.165.24
-  port: 11371
+  server: 82.40.51.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -72,6 +72,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 07 - aceo
+  server: 84.75.165.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇳🇴 挪威 (Norway) 08 - aceo
+  server: 84.75.165.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +107,8 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 04 - aceo
   - 🇳🇴 挪威 (Norway) 05 - aceo
   - 🇳🇴 挪威 (Norway) 06 - aceo
+  - 🇳🇴 挪威 (Norway) 07 - aceo
+  - 🇳🇴 挪威 (Norway) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -94,5 +120,7 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 04 - aceo
   - 🇳🇴 挪威 (Norway) 05 - aceo
   - 🇳🇴 挪威 (Norway) 06 - aceo
+  - 🇳🇴 挪威 (Norway) 07 - aceo
+  - 🇳🇴 挪威 (Norway) 08 - aceo
 rules:
 - MATCH,PROXIES
