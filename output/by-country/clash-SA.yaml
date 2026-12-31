@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇱 AL 01 - aceo
-  server: 82.41.188.162
+- name: 🇸🇦 沙特 (Saudi Arabia) 01 - aceo
+  server: 185.253.118.245
   port: 443
   udp: true
   type: vless
-  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+  uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
-    short-id: 8a554f2a5bffb13f
-  servername: 11a3aet.al1.safetunn.shop
-  client-fingerprint: firefox
+    public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+    short-id: cd62f7ddf72a2dcc
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇱 AL 01 - aceo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇱 AL 01 - aceo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - aceo
 rules:
 - MATCH,PROXIES

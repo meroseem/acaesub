@@ -12,27 +12,35 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "149.33.28.231",
+      "server_port": 443,
+      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
+          "short_id": "6a6680c01e3f601a"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
-      "server": "63.33.112.153",
+      "server": "3.10.88.113",
       "server_port": 443,
-      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
+      "uuid": "dc928b4f-eb57-4323-922f-431402cfb5b6",
       "tls": {
         "enabled": true,
-        "server_name": "aws95-03d6.ir-learn.com",
+        "server_name": "aws22-55f9.ir-learn.com",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -44,35 +52,12 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
+        "path": "/Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj"
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
-      "server": "aws23-5f99.ir-learn.com",
-      "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 05 - aceo",
       "server": "51.24.252.205",
       "server_port": 443,
       "uuid": "1d00151e-a3c7-479a-877a-0aac4011c6cb",
@@ -94,6 +79,48 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 05 - aceo",
+      "server": "63.33.112.153",
+      "server_port": 443,
+      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws95-03d6.ir-learn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 06 - aceo",
+      "server": "34.255.236.200",
+      "server_port": 443,
+      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws23-5f99.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
+        "headers": {
+          "Host": "aws23-5f99.ir-learn.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -102,7 +129,8 @@
         "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
-        "🇮🇪 爱尔兰 (Ireland) 05 - aceo"
+        "🇮🇪 爱尔兰 (Ireland) 05 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 06 - aceo"
       ]
     },
     {
@@ -113,7 +141,8 @@
         "🇮🇪 爱尔兰 (Ireland) 02 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 03 - aceo",
         "🇮🇪 爱尔兰 (Ireland) 04 - aceo",
-        "🇮🇪 爱尔兰 (Ireland) 05 - aceo"
+        "🇮🇪 爱尔兰 (Ireland) 05 - aceo",
+        "🇮🇪 爱尔兰 (Ireland) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
