@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - aceo
-  server: 107.149.35.6
-  port: 11371
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 02 - aceo
   server: 107.149.35.15
   port: 11371
@@ -27,30 +23,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 03 - aceo
-  server: 144.31.150.19
-  port: 443
+  server: s.vnexjet.ir
+  port: 9443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  uuid: VnexVpn
   tls: true
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
+  servername: s.vnexjet.ir
+  skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 04 - aceo
-  server: 107.149.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 - aceo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -63,22 +45,29 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - aceo
-  server: 213.176.92.148
-  port: 40647
+- name: 🇫🇮 芬兰 (Finland) 05 - aceo
+  server: 107.149.35.17
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 07 - aceo
-  server: s.vnexjet.ir
-  port: 9443
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 06 - aceo
+  server: 144.31.150.19
+  port: 443
   udp: true
   type: vless
-  uuid: VnexVpn
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
   tls: true
-  servername: s.vnexjet.ir
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -91,7 +80,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - aceo
   - 🇫🇮 芬兰 (Finland) 05 - aceo
   - 🇫🇮 芬兰 (Finland) 06 - aceo
-  - 🇫🇮 芬兰 (Finland) 07 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -103,6 +91,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - aceo
   - 🇫🇮 芬兰 (Finland) 05 - aceo
   - 🇫🇮 芬兰 (Finland) 06 - aceo
-  - 🇫🇮 芬兰 (Finland) 07 - aceo
 rules:
 - MATCH,PROXIES

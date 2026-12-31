@@ -6,14 +6,35 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇱 智利 (Chile) 01 - aceo",
-      "server": "207.210.103.18",
+      "server": "207.210.103.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇨🇱 智利 (Chile) 02 - aceo",
+      "server": "130.94.104.132",
+      "server_port": 443,
+      "uuid": "8380a294-f800-4fa1-aa02-fdaaf1e60316",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s",
+          "short_id": "fc3c7dcee5b06c3b"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇱 智利 (Chile) 03 - aceo",
       "server": "207.210.103.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -30,7 +51,8 @@
       "outbounds": [
         "auto",
         "🇨🇱 智利 (Chile) 01 - aceo",
-        "🇨🇱 智利 (Chile) 02 - aceo"
+        "🇨🇱 智利 (Chile) 02 - aceo",
+        "🇨🇱 智利 (Chile) 03 - aceo"
       ]
     },
     {
@@ -38,7 +60,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇱 智利 (Chile) 01 - aceo",
-        "🇨🇱 智利 (Chile) 02 - aceo"
+        "🇨🇱 智利 (Chile) 02 - aceo",
+        "🇨🇱 智利 (Chile) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
