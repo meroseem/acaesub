@@ -6,9 +6,9 @@
     {
       "type": "vless",
       "tag": "🇸🇦 沙特 (Saudi Arabia) 01 - aceo",
-      "server": "185.253.118.245",
+      "server": "130.94.120.81",
       "server_port": 443,
-      "uuid": "a08a6704-b6c0-4893-bdf2-da13f935e58f",
+      "uuid": "02889acc-ec94-4529-bb57-1ea9c0c82d92",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -19,8 +19,29 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw",
-          "short_id": "cd62f7ddf72a2dcc"
+          "public_key": "H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w",
+          "short_id": "bab903504066c4ca"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 02 - aceo",
+      "server": "130.94.57.31",
+      "server_port": 443,
+      "uuid": "418e46e0-288d-46d2-9d81-fcc8474ab52c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc",
+          "short_id": "e268aaad66c7383e"
         }
       }
     },
@@ -29,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇦 沙特 (Saudi Arabia) 01 - aceo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - aceo",
+        "🇸🇦 沙特 (Saudi Arabia) 02 - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 沙特 (Saudi Arabia) 01 - aceo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - aceo",
+        "🇸🇦 沙特 (Saudi Arabia) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

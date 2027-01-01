@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - aceo
+  server: 212.60.154.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲 TM 02 - aceo
   server: 212.60.154.7
   port: 52014
   udp: true
@@ -17,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇲 TM 02 - aceo
+- name: 🇹🇲 TM 03 - aceo
   server: 212.60.154.8
   port: 1270
   udp: true
@@ -28,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 03 - aceo
+- name: 🇹🇲 TM 04 - aceo
   server: 212.60.154.17
   port: 1270
   udp: true
@@ -39,7 +46,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 04 - aceo
+- name: 🇹🇲 TM 05 - aceo
   server: 212.60.154.6
   port: 11371
   udp: true
@@ -59,6 +66,7 @@ proxy-groups:
   - 🇹🇲 TM 02 - aceo
   - 🇹🇲 TM 03 - aceo
   - 🇹🇲 TM 04 - aceo
+  - 🇹🇲 TM 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,5 +76,6 @@ proxy-groups:
   - 🇹🇲 TM 02 - aceo
   - 🇹🇲 TM 03 - aceo
   - 🇹🇲 TM 04 - aceo
+  - 🇹🇲 TM 05 - aceo
 rules:
 - MATCH,PROXIES
