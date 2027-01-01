@@ -25,17 +25,6 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
-  server: 151.245.149.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - aceo
   server: 3.10.88.113
   port: 443
   udp: true
@@ -48,8 +37,8 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
-- name: 🇮🇪 爱尔兰 (Ireland) 05 - aceo
-  server: 151.245.149.8
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - aceo
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
@@ -59,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - aceo
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - aceo
   server: 51.24.252.205
   port: 443
   udp: true
@@ -72,22 +61,18 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - aceo
-  server: 34.255.236.200
-  port: 443
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - aceo
+  server: 151.245.149.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: aws23-5f99.ir-learn.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 爱尔兰 (Ireland) 08 - aceo
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - aceo
   server: 63.33.112.153
   port: 443
   udp: true
@@ -100,6 +85,19 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+- name: 🇮🇪 爱尔兰 (Ireland) 08 - aceo
+  server: aws23-5f99.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
 proxy-groups:
 - name: PROXIES
   type: select
