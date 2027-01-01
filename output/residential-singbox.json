@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
+      "server": "209.9.201.184",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
+          "short_id": "e9d638b375f67e5b"
+        }
+      }
     },
     {
       "type": "vmess",
@@ -27,8 +40,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - aceo",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - aceo",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -43,18 +64,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - aceo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - aceo",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - aceo"
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
