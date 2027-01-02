@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇩 印尼 (Indonesia) 02 - aceo
-  server: 87.229.48.7
+  server: 87.229.48.16
   port: 52014
   udp: true
   type: vless
@@ -23,9 +23,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 03 - aceo
-  server: 87.229.48.16
+  server: 87.229.48.7
   port: 52014
   udp: true
   type: vless
@@ -49,8 +49,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 05 - aceo
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -71,17 +71,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 07 - aceo
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 08 - aceo
   server: 172.235.244.154
   port: 2443
   udp: true
@@ -101,7 +90,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - aceo
   - 🇮🇩 印尼 (Indonesia) 06 - aceo
   - 🇮🇩 印尼 (Indonesia) 07 - aceo
-  - 🇮🇩 印尼 (Indonesia) 08 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,6 +102,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - aceo
   - 🇮🇩 印尼 (Indonesia) 06 - aceo
   - 🇮🇩 印尼 (Indonesia) 07 - aceo
-  - 🇮🇩 印尼 (Indonesia) 08 - aceo
 rules:
 - MATCH,PROXIES
